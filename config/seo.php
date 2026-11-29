@@ -18,6 +18,11 @@
 
 return [
 
+    // Stay pages (/stays/*) release on a 30-day schedule; see
+    // App\Support\StayPages::RELEASE_START. Set to true only to preview
+    // every page locally before its release date.
+    'stays_show_all' => (bool) env('STAY_PAGES_SHOW_ALL', false),
+
     // Falls back to these when a route has no entry below.
     'defaults' => [
         'title'       => 'Villa Fabulosa',

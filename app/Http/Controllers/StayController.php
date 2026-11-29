@@ -12,6 +12,9 @@ class StayController extends Controller
 {
     public function index()
     {
+        // The hub stays hidden until the first page's release date.
+        abort_if(StayPages::published() === [], 404);
+
         return view('frontend.stays.index', [
             'groups'    => StayPages::grouped(),
             'locations' => StayPages::LOCATION_ORDER,

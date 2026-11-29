@@ -67,9 +67,12 @@ class SitemapController extends Controller
             }
         }
 
-        // Keyword x location stay pages, plus their hub.
-        $urls[] = ['loc' => Seo::absolute('stays'), 'priority' => '0.7', 'changefreq' => 'monthly'];
-        foreach (StayPages::all() as $page) {
+        // Keyword x location stay pages released so far, plus their hub.
+        $stays = StayPages::published();
+        if ($stays) {
+            $urls[] = ['loc' => Seo::absolute('stays'), 'priority' => '0.7', 'changefreq' => 'weekly'];
+        }
+        foreach ($stays as $page) {
             $urls[] = ['loc' => Seo::absolute($page['path']), 'priority' => '0.6', 'changefreq' => 'monthly'];
         }
 

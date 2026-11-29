@@ -2,6 +2,7 @@
 
 namespace App\Support;
 
+use Carbon\Carbon;
 use RuntimeException;
 
 /**
@@ -39,7 +40,17 @@ class StayPages
         'temecula-wine-country', 'riverside-county', 'southern-california', 'los-angeles', 'orange-county',
     ];
 
-    private static ?array $cache = null;
+    /**
+     * Rolling release: pages go live over 30 days starting on this date
+     * (app timezone, America/Los_Angeles), in keyword-sheet order.
+     * Days 1-20 release 7 pages each and days 21-30 release 6 each (= 200).
+     * Before its date a page returns 404 and is left out of the hub,
+     * sitemap and related links. Set STAY_PAGES_SHOW_ALL=true to preview all.
+     */
+    public const RELEASE_START = '2026-12-01';
+
+    /** @var array|null */
+    private static $cache = null;
 
     /** @return array<string, array> all pages keyed by slug, in sheet order */
     public static function all(): array
@@ -54,6 +65,7 @@ class StayPages
         $amenities = self::json("$dir/amenities.json");
 
         $pages = [];
+        $index = 0;
         foreach (self::KEYWORD_ORDER as $kwIndex => $kwSlug) {
             if (! isset($keywords[$kwSlug])) {
                 throw new RuntimeException("Missing keyword data: $kwSlug");
@@ -69,8 +81,11 @@ class StayPages
                 $intro = $intros[$kwSlug];
 
                 $slug = self::slug($kwSlug, $locSlug, $loc['mode']);
+                $day  = self::releaseDay($index++);
                 $pages[$slug] = [
                     'slug'          => $slug,
+                    'release_day'   => $day,
+                    'release_date'  => Carbon::parse(self::RELEASE_START)->addDays($day - 1)->toDateString(),
                     'path'          => 'stays/' . $slug,
                     'keyword'       => $kw['keyword'],
                     'keyword_slug'  => $kwSlug,
@@ -107,9 +122,29 @@ class StayPages
         return self::$cache = $pages;
     }
 
+    /** Pages whose release date has arrived (or all, when previewing). */
+    public static function published(): array
+    {
+        if (config('seo.stays_show_all')) {
+            return self::all();
+        }
+
+        $today = Carbon::today(config('app.timezone'))->toDateString();
+
+        return array_filter(self::all(), function ($p) use ($today) {
+            return $p['release_date'] <= $today;
+        });
+    }
+
     public static function find(string $slug): ?array
     {
-        return self::all()[$slug] ?? null;
+        return self::published()[$slug] ?? null;
+    }
+
+    /** Day 1-30 of the rolling release for the page at this 0-based index. */
+    public static function releaseDay(int $index): int
+    {
+        return $index < 140 ? intdiv($index, 7) + 1 : 20 + intdiv($index - 140, 6) + 1;
     }
 
     /**
@@ -118,7 +153,7 @@ class StayPages
      */
     public static function related(array $page): array
     {
-        $all = self::all();
+        $all = self::published();
 
         $sameKeyword = array_values(array_filter($all, function ($p) use ($page) {
             return $p['keyword_slug'] === $page['keyword_slug'] && $p['slug'] !== $page['slug'];
@@ -129,7 +164,10 @@ class StayPages
         $sameLocation = [];
         foreach ([-3, -2, -1, 1, 2, 3] as $step) {
             $kw = self::KEYWORD_ORDER[($i + $step + $n) % $n];
-            $sameLocation[] = $all[self::slug($kw, $page['location_slug'], $page['mode'])];
+            $slug = self::slug($kw, $page['location_slug'], $page['mode']);
+            if (isset($all[$slug])) {
+                $sameLocation[] = $all[$slug];
+            }
         }
 
         return ['same_keyword' => $sameKeyword, 'same_location' => $sameLocation];
@@ -139,7 +177,7 @@ class StayPages
     public static function grouped(): array
     {
         $groups = [];
-        foreach (self::all() as $p) {
+        foreach (self::published() as $p) {
             $groups[$p['keyword_slug']]['keyword'] = $p['keyword'];
             $groups[$p['keyword_slug']]['pages'][] = $p;
         }

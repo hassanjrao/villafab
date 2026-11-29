@@ -31,7 +31,9 @@
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/weight-loss-retreats') }}">Weight Loss Retreats</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/detox-retreats') }}">Detox Retreats</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/spa-retreats') }}">Spa Retreats</a></li>
+            @if (\App\Support\StayPages::published())
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/stays') }}">Group Stays</a></li>
+            @endif
         </ul>
         <div class="row justify-content-center mb-3">
             <a href="{{ url('/airbnb') }}" class="text-danger font-weight-bold">Airbnb,</a>
