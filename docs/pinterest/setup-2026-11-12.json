@@ -1,0 +1,721 @@
+{
+  "date": "2026-11-12",
+  "verified_at": "2026-11-12T14:09:26.600Z",
+  "timezone": "Asia/Karachi",
+  "account": "VillaFabulosa",
+  "state": "native_queue_full_backlog_planned",
+  "previous_checkpoint": "setup-2026-11-08.json",
+  "domain": {
+    "domain": "villafabulosa.com",
+    "status": "claimed_reload_verified",
+    "verified_date": "2026-10-27",
+    "public_tag_verified": true,
+    "source": "domain-claim-setup-2026-10-27.md"
+  },
+  "counts": {
+    "campaign_total": 75,
+    "published": 45,
+    "scheduled": 10,
+    "prepared_planned_backlog": 20,
+    "historical_verified_scheduling_submissions": 42,
+    "public_boards": 5,
+    "existing_pin_moves_reload_verified": 13
+  },
+  "boards": [
+    {
+      "id": "board_1",
+      "name": "Villa Fabulosa | Luxury Estate & Resort Amenities",
+      "url": "https://www.pinterest.com/VillaFabulosa/villa-fabulosa-luxury-estate-resort-amenities/",
+      "public": true,
+      "target": 15,
+      "published": 8,
+      "scheduled": 3,
+      "planned_backlog": 4
+    },
+    {
+      "id": "board_2",
+      "name": "Temecula Wine Country Vacation Rental",
+      "url": "https://www.pinterest.com/VillaFabulosa/temecula-wine-country-vacation-rental/",
+      "public": true,
+      "target": 15,
+      "published": 9,
+      "scheduled": 2,
+      "planned_backlog": 4
+    },
+    {
+      "id": "board_3",
+      "name": "Group Vacation Home & Family Reunion Ideas",
+      "url": "https://www.pinterest.com/VillaFabulosa/group-vacation-home-family-reunion-ideas/",
+      "public": true,
+      "target": 15,
+      "published": 10,
+      "scheduled": 2,
+      "planned_backlog": 3
+    },
+    {
+      "id": "board_4",
+      "name": "Resort-Style Pool & Outdoor Living",
+      "url": "https://www.pinterest.com/VillaFabulosa/resort-style-pool-outdoor-living/",
+      "public": true,
+      "target": 15,
+      "published": 9,
+      "scheduled": 2,
+      "planned_backlog": 4
+    },
+    {
+      "id": "board_5",
+      "name": "Corporate Retreats & Private Getaways",
+      "url": "https://www.pinterest.com/VillaFabulosa/corporate-retreats-private-getaways/",
+      "public": true,
+      "target": 15,
+      "published": 9,
+      "scheduled": 1,
+      "planned_backlog": 5
+    }
+  ],
+  "reconciliation": {
+    "live_queue_before_refill": {
+      "future_pins": 0,
+      "read_at_local": "2026-11-12T18:57+05:00",
+      "timezone": "Asia/Karachi"
+    },
+    "method": "Read-only scheduleVerifyPublic: full public Pin reload, Edit Pin readback, Cancel without saving; public graphic visually compared with the prepared PNG."
+  },
+  "newly_reconciled_public": [
+    {
+      "id": "067",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501521617/",
+      "posted_date": "2026-11-08",
+      "posted_date_basis": "Native scheduled date (2026-11-08T15:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "073",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501525347/",
+      "posted_date": "2026-11-08",
+      "posted_date_basis": "Native scheduled date (2026-11-08T20:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "040",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501537893/",
+      "posted_date": "2026-11-09",
+      "posted_date_basis": "Native scheduled date (2026-11-09T10:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "050",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501539949/",
+      "posted_date": "2026-11-09",
+      "posted_date_basis": "Native scheduled date (2026-11-09T15:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "019",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501543634/",
+      "posted_date": "2026-11-09",
+      "posted_date_basis": "Native scheduled date (2026-11-09T20:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "031",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501555951/",
+      "posted_date": "2026-11-10",
+      "posted_date_basis": "Native scheduled date (2026-11-10T10:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "017",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501558885/",
+      "posted_date": "2026-11-10",
+      "posted_date_basis": "Native scheduled date (2026-11-10T15:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "055",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501562062/",
+      "posted_date": "2026-11-10",
+      "posted_date_basis": "Native scheduled date (2026-11-10T20:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "023",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501573663/",
+      "posted_date": "2026-11-11",
+      "posted_date_basis": "Native scheduled date (2026-11-11T10:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    },
+    {
+      "id": "072",
+      "public_pin_url": "https://www.pinterest.com/pin/743868063501576543/",
+      "posted_date": "2026-11-11",
+      "posted_date_basis": "Native scheduled date (2026-11-11T15:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.",
+      "public_ai_badge": "not_observed",
+      "verified": true
+    }
+  ],
+  "backlog_rebase": {
+    "date": "2026-11-12",
+    "shift": "+1 day",
+    "affected": 30,
+    "first": {
+      "id": "056",
+      "from": "2026-11-11T20:00:00+05:00",
+      "to": "2026-11-12T20:00:00+05:00"
+    },
+    "last": {
+      "id": "025",
+      "from": "2026-11-21T15:00:00+05:00",
+      "to": "2026-11-22T15:00:00+05:00"
+    },
+    "reason": "Ten queued Pins (067-072) had published; native queue read 0 future Pins at about 18:57 Asia/Karachi, after the slots for 056 (11 Nov 20:00), 024 and 061 had passed. The smallest whole-day shift keeps every daily grouping; 056 moves alone to 12 Nov 20:00 because 023/072 from its original day had already published."
+  },
+  "scheduled": [
+    {
+      "id": "056",
+      "native_scheduled_pin_id": "4028548293223028096",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028548293223028096/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Rent A Mansion For A Weekend in Southern California | Villa Fabulosa",
+      "board": "Resort-Style Pool & Outdoor Living",
+      "original_planned_local": "2026-11-07T20:00:00+05:00",
+      "scheduled_local": "2026-11-12T20:00:00+05:00",
+      "scheduled_utc": "2026-11-12T15:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Rent A Mansion For A Weekend in Southern California | Villa Fabulosa",
+        "description": "Planning to rent a mansion for a weekend in Southern California? Meet Villa Fabulosa, a private estate for your next shared escape. Unwind beside the illuminated private pool and enjoy the open courtyard. Check available dates and stay requirements at VillaFabulosa.com. #SouthernCalifornia #PoolsideEscape #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_056",
+        "board": "Resort-Style Pool & Outdoor Living",
+        "date": "11/12/2026",
+        "time": "08:00 PM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "024",
+      "native_scheduled_pin_id": "4028549765827288640",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028549765827288640/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Exclusive Villa Rentals in Temecula Wine Country | Villa Fabulosa",
+      "board": "Villa Fabulosa | Luxury Estate & Resort Amenities",
+      "original_planned_local": "2026-11-08T10:00:00+05:00",
+      "scheduled_local": "2026-11-13T10:00:00+05:00",
+      "scheduled_utc": "2026-11-13T05:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Exclusive Villa Rentals in Temecula Wine Country | Villa Fabulosa",
+        "description": "Considering exclusive villa rentals in Temecula Wine Country? Meet Villa Fabulosa, a private estate for your next shared escape. Recharge in a bright two-bed bedroom with glass doors toward the courtyard. See the estate and check availability at VillaFabulosa.com. #TemeculaWineCountry #VillaStay #LuxuryVilla",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_024",
+        "board": "Villa Fabulosa | Luxury Estate & Resort Amenities",
+        "date": "11/13/2026",
+        "time": "10:00 AM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "061",
+      "native_scheduled_pin_id": "4028551114681738368",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028551114681738368/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Luxury Holiday Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa",
+      "board": "Resort-Style Pool & Outdoor Living",
+      "original_planned_local": "2026-11-08T15:00:00+05:00",
+      "scheduled_local": "2026-11-13T15:00:00+05:00",
+      "scheduled_utc": "2026-11-13T10:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Luxury Holiday Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa",
+        "description": "Comparing luxury holiday rentals for a getaway from Los Angeles? Plan a stay at Villa Fabulosa in Temecula Wine Country. Recharge by the private pool, with loungers and courtyard space for an easy afternoon. Explore the property and available dates at VillaFabulosa.com. #LosAngelesGetaway #PoolsideEscape #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_061",
+        "board": "Resort-Style Pool & Outdoor Living",
+        "date": "11/13/2026",
+        "time": "03:00 PM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "035",
+      "native_scheduled_pin_id": "4028552364483829312",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028552364483829312/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Large Vacation Rental in Southern California | Villa Fabulosa",
+      "board": "Corporate Retreats & Private Getaways",
+      "original_planned_local": "2026-11-08T20:00:00+05:00",
+      "scheduled_local": "2026-11-13T20:00:00+05:00",
+      "scheduled_utc": "2026-11-13T15:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Large Vacation Rental in Southern California | Villa Fabulosa",
+        "description": "Searching for a large vacation rental in Southern California? Get to know Villa Fabulosa and make room for time together. Gather around the dining table, with blue-accented place settings and courtyard views. Find property details and check dates at VillaFabulosa.com. #SouthernCalifornia #GroupGetaway #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_035",
+        "board": "Corporate Retreats & Private Getaways",
+        "date": "11/13/2026",
+        "time": "08:00 PM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "022",
+      "native_scheduled_pin_id": "4028553744542723264",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028553744542723264/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Luxury Villa Vacation Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa",
+      "board": "Temecula Wine Country Vacation Rental",
+      "original_planned_local": "2026-11-09T10:00:00+05:00",
+      "scheduled_local": "2026-11-14T10:00:00+05:00",
+      "scheduled_utc": "2026-11-14T05:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Luxury Villa Vacation Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa",
+        "description": "Comparing luxury villa vacation rentals for your next trip for a getaway from Los Angeles? Plan a stay at Villa Fabulosa in Temecula Wine Country. Take in the blue-lit pool, covered dining area and hills from this elevated courtyard view. Plan your next stay at VillaFabulosa.com. #LosAngelesGetaway #WineCountryEscape #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_022",
+        "board": "Temecula Wine Country Vacation Rental",
+        "date": "11/14/2026",
+        "time": "10:00 AM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "037",
+      "native_scheduled_pin_id": "4028557839459392128",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028557839459392128/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Large Vacation Rental | Temecula Getaway from Orange County | Villa Fabulosa",
+      "board": "Group Vacation Home & Family Reunion Ideas",
+      "original_planned_local": "2026-11-09T15:00:00+05:00",
+      "scheduled_local": "2026-11-14T15:00:00+05:00",
+      "scheduled_utc": "2026-11-14T10:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Large Vacation Rental | Temecula Getaway from Orange County | Villa Fabulosa",
+        "description": "Need a large vacation rental for your next shared stay for a getaway from Orange County? Plan a stay at Villa Fabulosa in Temecula Wine Country. Start a relaxed day in the bright kitchen with its island and blue accent lighting. Explore the property and available dates at VillaFabulosa.com. #OrangeCountyGetaway #VacationHome #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_037",
+        "board": "Group Vacation Home & Family Reunion Ideas",
+        "date": "11/14/2026",
+        "time": "03:00 PM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "026",
+      "native_scheduled_pin_id": "4028558984101536064",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028558984101536064/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Exclusive Villa Rentals in Southern California | Villa Fabulosa",
+      "board": "Villa Fabulosa | Luxury Estate & Resort Amenities",
+      "original_planned_local": "2026-11-09T20:00:00+05:00",
+      "scheduled_local": "2026-11-14T20:00:00+05:00",
+      "scheduled_utc": "2026-11-14T15:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Exclusive Villa Rentals in Southern California | Villa Fabulosa",
+        "description": "Exploring exclusive villa rentals for a private escape in Southern California? Discover the private estate setting at Villa Fabulosa. Step through the contemporary foyer into bright interiors with blue accents. Plan your next stay at VillaFabulosa.com. #SouthernCalifornia #PrivateEstate #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_026",
+        "board": "Villa Fabulosa | Luxury Estate & Resort Amenities",
+        "date": "11/14/2026",
+        "time": "08:00 PM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "060",
+      "native_scheduled_pin_id": "4028560531932732096",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028560531932732096/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Luxury Holiday Rentals in Southern California | Villa Fabulosa",
+      "board": "Group Vacation Home & Family Reunion Ideas",
+      "original_planned_local": "2026-11-10T10:00:00+05:00",
+      "scheduled_local": "2026-11-15T10:00:00+05:00",
+      "scheduled_utc": "2026-11-15T05:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Luxury Holiday Rentals in Southern California | Villa Fabulosa",
+        "description": "Considering luxury holiday rentals in Southern California? Meet Villa Fabulosa, a private estate for your next shared escape. Take a playful break in the game room with arcade cabinets and indoor games. See the estate and check availability at VillaFabulosa.com. #SouthernCalifornia #FamilyGetaway #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_060",
+        "board": "Group Vacation Home & Family Reunion Ideas",
+        "date": "11/15/2026",
+        "time": "10:00 AM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "063",
+      "native_scheduled_pin_id": "4028561694293008704",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028561694293008704/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Private Villas To Rent in Temecula Wine Country | Villa Fabulosa",
+      "board": "Temecula Wine Country Vacation Rental",
+      "original_planned_local": "2026-11-10T15:00:00+05:00",
+      "scheduled_local": "2026-11-15T15:00:00+05:00",
+      "scheduled_utc": "2026-11-15T10:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Private Villas To Rent in Temecula Wine Country | Villa Fabulosa",
+        "description": "Looking for private villas to rent in Temecula Wine Country? Get to know Villa Fabulosa and make room for time together. Plan time together around the private pool and outdoor gathering areas. Find property details and check dates at VillaFabulosa.com. #TemeculaWineCountry #PrivateEstate #LuxuryVilla",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_063",
+        "board": "Temecula Wine Country Vacation Rental",
+        "date": "11/15/2026",
+        "time": "03:00 PM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    },
+    {
+      "id": "029",
+      "native_scheduled_pin_id": "4028562813703112192",
+      "owner_only_preview_url": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028562813703112192/",
+      "public_pin_url": null,
+      "actual_posted_date": null,
+      "title": "Rent Luxury Houses in Riverside County | Villa Fabulosa",
+      "board": "Villa Fabulosa | Luxury Estate & Resort Amenities",
+      "original_planned_local": "2026-11-10T20:00:00+05:00",
+      "scheduled_local": "2026-11-15T20:00:00+05:00",
+      "scheduled_utc": "2026-11-15T15:00:00.000Z",
+      "saved_schedule_verified": true,
+      "saved_fields": {
+        "title": "Rent Luxury Houses in Riverside County | Villa Fabulosa",
+        "description": "Want to rent luxury houses in Temecula, Riverside County? Consider Villa Fabulosa for a stay with family or friends. Recharge in a comfortable bedroom after a day spent exploring wine country. Explore the property and available dates at VillaFabulosa.com. #RiversideCounty #VillaStay #TemeculaWineCountry",
+        "destination": "https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_029",
+        "board": "Villa Fabulosa | Luxury Estate & Resort Amenities",
+        "date": "11/15/2026",
+        "time": "08:00 PM",
+        "timezone": "Asia/Karachi"
+      },
+      "verification_scope": {
+        "reloaded_saved_fields": [
+          "title",
+          "description",
+          "destination",
+          "board",
+          "date",
+          "time"
+        ],
+        "pre_submission_only": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "unavailable_in_saved_ui": [
+          "alt_text",
+          "manualAI",
+          "person",
+          "adOnly"
+        ],
+        "image": "original asset uploaded and queue preview visually present; saved image not replaceable"
+      }
+    }
+  ],
+  "next_planned": {
+    "id": "047",
+    "local": "2026-11-16T10:00:00+05:00",
+    "utc": "2026-11-16T05:00:00.000Z",
+    "board": "Temecula Wine Country Vacation Rental",
+    "condition": "Reconcile live queue and public Pins; schedule only when capacity opens and this slot is still future."
+  },
+  "earliest_expected_opening": {
+    "after_id": "056",
+    "local": "2026-11-12T20:00:00+05:00",
+    "utc": "2026-11-12T15:00:00.000Z"
+  },
+  "native_limit": {
+    "future_pins": 10,
+    "days_ahead": 30,
+    "source": "https://help.pinterest.com/en/business/article/schedule-pins"
+  },
+  "final_queue_readback": {
+    "request_id": "1794492550661-ms2r6wfiwui",
+    "readOnly": true,
+    "url": "https://www.pinterest.com/VillaFabulosa/scheduled-pins/",
+    "timezone": "Asia/Karachi",
+    "text": "Skip to content\nPinterest\nV\nVilla Fabulosa's profile\n9\nScheduled Pins\n10 Pins ‧ Only visible to you\nScheduled for\nThu, 11/12\n08:00 PM\nRent A Mansion For A Weekend in Southern California | Villa Fabulosa\nResort-Style Pool & Outdoor Living\nScheduled for\nFri, 11/13\n10:00 AM\nExclusive Villa Rentals in Temecula Wine Country | Villa Fabulosa\nVilla Fabulosa | Luxury Estate & Resort Amenities\nScheduled for\nFri, 11/13\n03:00 PM\nLuxury Holiday Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa\nResort-Style Pool & Outdoor Living\nScheduled for\nFri, 11/13\n08:00 PM\nLarge Vacation Rental in Southern California | Villa Fabulosa\nCorporate Retreats & Private Getaways\nScheduled for\nSat, 11/14\n10:00 AM\nLuxury Villa Vacation Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa\nTemecula Wine Country Vacation Rental\nScheduled for\nSat, 11/14\n03:00 PM\nLarge Vacation Rental | Temecula Getaway from Orange County | Villa Fabulosa\nGroup Vacation Home & Family Reunion Ideas\nScheduled for\nSat, 11/14\n08:00 PM\nExclusive Villa Rentals in Southern California | Villa Fabulosa\nVilla Fabulosa | Luxury Estate & Resort Amenities\nScheduled for\nSun, 11/15\n10:00 AM\nLuxury Holiday Rentals in Southern California | Villa Fabulosa\nGroup Vacation Home & Family Reunion Ideas\nScheduled for\nSun, 11/15\n03:00 PM\nPrivate Villas To Rent in Temecula Wine Country | Villa Fabulosa\nTemecula Wine Country Vacation Rental\nScheduled for\nSun, 11/15\n08:00 PM\nRent Luxury Houses in Riverside County | Villa Fabulosa\nVilla Fabulosa | Luxury Estate & Resort Amenities",
+    "cards": [
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028548293223028096/",
+        "text": "Scheduled for\nThu, 11/12\n08:00 PM\nRent A Mansion For A Weekend in Southern California | Villa Fabulosa\nResort-Style Pool & Outdoor Living"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028549765827288640/",
+        "text": "Scheduled for\nFri, 11/13\n10:00 AM\nExclusive Villa Rentals in Temecula Wine Country | Villa Fabulosa\nVilla Fabulosa | Luxury Estate & Resort Amenities"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028551114681738368/",
+        "text": "Scheduled for\nFri, 11/13\n03:00 PM\nLuxury Holiday Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa\nResort-Style Pool & Outdoor Living"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028552364483829312/",
+        "text": "Scheduled for\nFri, 11/13\n08:00 PM\nLarge Vacation Rental in Southern California | Villa Fabulosa\nCorporate Retreats & Private Getaways"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028553744542723264/",
+        "text": "Scheduled for\nSat, 11/14\n10:00 AM\nLuxury Villa Vacation Rentals | Temecula Getaway from Los Angeles | Villa Fabulosa\nTemecula Wine Country Vacation Rental"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028557839459392128/",
+        "text": "Scheduled for\nSat, 11/14\n03:00 PM\nLarge Vacation Rental | Temecula Getaway from Orange County | Villa Fabulosa\nGroup Vacation Home & Family Reunion Ideas"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028558984101536064/",
+        "text": "Scheduled for\nSat, 11/14\n08:00 PM\nExclusive Villa Rentals in Southern California | Villa Fabulosa\nVilla Fabulosa | Luxury Estate & Resort Amenities"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028560531932732096/",
+        "text": "Scheduled for\nSun, 11/15\n10:00 AM\nLuxury Holiday Rentals in Southern California | Villa Fabulosa\nGroup Vacation Home & Family Reunion Ideas"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028561694293008704/",
+        "text": "Scheduled for\nSun, 11/15\n03:00 PM\nPrivate Villas To Rent in Temecula Wine Country | Villa Fabulosa\nTemecula Wine Country Vacation Rental"
+      },
+      {
+        "href": "https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028562813703112192/",
+        "text": "Scheduled for\nSun, 11/15\n08:00 PM\nRent Luxury Houses in Riverside County | Villa Fabulosa\nVilla Fabulosa | Luxury Estate & Resort Amenities"
+      }
+    ]
+  },
+  "background_refill_installed": false,
+  "helper_changes": [
+    "None on 2026-11-12; the scheduler, scheduleVerifyPublic and scheduleVerifySaved were used unchanged. Reviewed dated copies tmp/record-public-nov12.cjs and tmp/rebase-backlog-nov12.cjs replaced the 8 November one-offs, which were not rerun.",
+    "Builder load stall: scheduleOpenDraft 037 timed out loading /pin-builder/ before any upload. With 037 still planned_not_submitted and the queue at five verified items, a clean close and driver relaunch cleared the in-memory guard; the wrapper then skipped the five verified Pins and completed 037-029."
+  ],
+  "cloud_sync_status": "synced_and_readback_verified",
+  "local_sync_status": "local_sync_verified",
+  "browser": {
+    "driver_closed_cleanly": true,
+    "dedicated_profile_retained_outside_repository": true,
+    "active_scheduling_ids": []
+  },
+  "local_sync_receipt": "setup-local-sync-2026-11-12.json",
+  "cloud_sync_receipt": "docs/pinterest/setup-cloud-sync-2026-11-12.json",
+  "builder_load_incident": {
+    "pin": "037",
+    "observed": "scheduleOpenDraft timed out in page.goto for /pin-builder/ before any upload.",
+    "checks_before_recovery": "Plan state planned_not_submitted; native queue read five verified items (056, 024, 061, 035, 022) and no unknown entries; in-memory guard refused a second draft.",
+    "recovery": "Controller close (closed: true), single driver relaunch, then tmp/pinterest-schedule-batch-client.cjs skipped the five verified Pins and completed 037-029."
+  },
+  "git": "Local branch pinterest/checkpoint-2026-11-08 (8 November checkpoint pushed to origin on that branch, commit 080d49f); this 12 November checkpoint is not committed or pushed."
+}
