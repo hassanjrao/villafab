@@ -1,0 +1,31 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Support\StayPages;
+
+/**
+ * Keyword x location landing pages under /stays. Content lives in
+ * resources/data/stays and is assembled by App\Support\StayPages.
+ */
+class StayController extends Controller
+{
+    public function index()
+    {
+        return view('frontend.stays.index', [
+            'groups'    => StayPages::grouped(),
+            'locations' => StayPages::LOCATION_ORDER,
+        ]);
+    }
+
+    public function show(string $slug)
+    {
+        $page = StayPages::find($slug);
+        abort_if($page === null, 404);
+
+        return view('frontend.stays.show', [
+            'page'    => $page,
+            'related' => StayPages::related($page),
+        ]);
+    }
+}

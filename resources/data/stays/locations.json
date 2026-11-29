@@ -1,0 +1,82 @@
+{
+  "temecula-wine-country": {
+    "name": "Temecula Wine Country",
+    "mode": "in",
+    "title_pattern": "{kw} in Temecula Wine Country",
+    "h1_pattern": "{kw} in Temecula Wine Country",
+    "heading": "Right in the heart of the Winery Loop",
+    "body": [
+      "Villa Fabulosa sits on Camino Del Vino, in the centre of Temecula's Winery Loop, so the tasting rooms are a short drive rather than a day trip. More than 55 wineries are close by, which lets a group plan an unhurried afternoon of tastings and still be back at the pool before sunset.",
+      "Mornings here often start with hot air balloons drifting over the vineyards, and the hillside setting gives the estate wide views across the valley. Old Town Temecula, golf courses and the valley's restaurants are all within easy reach when the group wants a night out."
+    ],
+    "getting_here": "The estate is at 39575 Camino Del Vino, Temecula, CA 92592. Guests driving in arrive straight into wine country, with no long transfer from a hotel district.",
+    "faq": {
+      "q": "Where exactly is Villa Fabulosa in Temecula Wine Country?",
+      "a": "The estate is at 39575 Camino Del Vino, Temecula, CA 92592, in the centre of the Winery Loop. More than 55 wineries are nearby, many of them a short drive from the front gate."
+    }
+  },
+  "riverside-county": {
+    "name": "Riverside County",
+    "mode": "in",
+    "title_pattern": "{kw} in Riverside County",
+    "h1_pattern": "{kw} in Riverside County",
+    "heading": "Riverside County's wine country, on your doorstep",
+    "body": [
+      "Temecula sits in the southwest corner of Riverside County, and its valley is the county's best-known wine region. Villa Fabulosa is on Camino Del Vino in the middle of that valley, so a stay here puts the group among the vineyards rather than on the edge of a city.",
+      "For families and friends spread across the Inland Empire, Temecula is an easy meeting point: close enough for a weekend, far enough to feel like a proper getaway. Once everyone arrives, the estate's pool, games and outdoor kitchen mean nobody has to leave unless they want to."
+    ],
+    "getting_here": "Guests coming from elsewhere in Riverside County usually reach the estate along I-15 or I-215, then the last few minutes through vineyard roads to Camino Del Vino.",
+    "faq": {
+      "q": "Is Villa Fabulosa in Riverside County?",
+      "a": "Yes. Villa Fabulosa is in Temecula, in southwest Riverside County, on Camino Del Vino in the centre of the Temecula Valley wine region."
+    }
+  },
+  "southern-california": {
+    "name": "Southern California",
+    "mode": "in",
+    "title_pattern": "{kw} in Southern California",
+    "h1_pattern": "{kw} in Southern California",
+    "heading": "Central to Southern California",
+    "body": [
+      "Temecula sits roughly between Los Angeles, Orange County and San Diego, which makes it one of the easier places in Southern California for a group arriving from several directions to meet. Villa Fabulosa gives that group one private estate in wine country instead of a cluster of hotel rooms.",
+      "Southern California's mild climate means the pool, pergola and sports court are usable for much of the year, and the valley's breezes keep summer evenings comfortable outside. Wine tasting, balloon flights and Old Town Temecula add a day out when the group wants one."
+    ],
+    "getting_here": "From San Diego the drive north on I-15 is about 60 miles. From Los Angeles and Orange County it is roughly 50 to 90 miles depending on where you start, so most of Southern California is within a two-hour drive in normal traffic.",
+    "faq": {
+      "q": "How far is Villa Fabulosa from the main Southern California cities?",
+      "a": "Temecula is about 60 miles from San Diego, roughly 50 to 60 miles from most of Orange County and about 85 to 90 miles from downtown Los Angeles. Drive times depend heavily on traffic, so check a live map before you leave."
+    }
+  },
+  "los-angeles": {
+    "name": "Los Angeles",
+    "mode": "from",
+    "title_pattern": "{kw} | Temecula Getaway from Los Angeles",
+    "h1_pattern": "{kw}: A Temecula Getaway from Los Angeles",
+    "heading": "Why Angelenos come to Temecula",
+    "body": [
+      "Villa Fabulosa is in Temecula Wine Country, not in Los Angeles, and that is the point: it is close enough to reach after work on a Friday, yet far enough from the city to feel like a real escape. The estate trades traffic and noise for vineyard views, a private pool and space for the whole group under one roof.",
+      "Groups from Los Angeles often find that one estate costs less effort than coordinating several hotel rooms or a rental in the city. Everyone gathers in the same kitchen, the same game room and around the same pool, with the wineries a short drive away when the group is ready."
+    ],
+    "getting_here": "Temecula is about 85 to 90 miles from downtown Los Angeles. Most guests drive east and then south on I-15, and the trip usually takes between an hour and a half and two and a half hours depending on traffic.",
+    "faq": {
+      "q": "How long is the drive from Los Angeles to Villa Fabulosa?",
+      "a": "The estate is in Temecula, about 85 to 90 miles from downtown Los Angeles. In normal traffic the drive usually takes an hour and a half to two and a half hours, so leaving early on Friday helps."
+    }
+  },
+  "orange-county": {
+    "name": "Orange County",
+    "mode": "from",
+    "title_pattern": "{kw} | Temecula Getaway from Orange County",
+    "h1_pattern": "{kw}: A Temecula Getaway from Orange County",
+    "heading": "An easy escape from Orange County",
+    "body": [
+      "Villa Fabulosa is in Temecula Wine Country, inland from Orange County, which makes it one of the quickest ways for OC groups to swap the coast for vineyards. It is a change of scenery without a flight or a long road trip.",
+      "Orange County families and friends often use the estate for birthdays, reunions and long weekends because everyone can drive in separately and still be together within a couple of hours. Once there, the pool, mini golf and game room keep the group on site, with tastings nearby."
+    ],
+    "getting_here": "Temecula is roughly 50 to 60 miles from most of Orange County. Depending on where you start and the traffic, the drive is usually about an hour to an hour and a half.",
+    "faq": {
+      "q": "How far is Villa Fabulosa from Orange County?",
+      "a": "The estate is in Temecula, roughly 50 to 60 miles from most of Orange County. In normal traffic the drive is usually about an hour to an hour and a half."
+    }
+  }
+}

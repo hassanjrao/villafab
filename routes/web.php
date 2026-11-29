@@ -8,6 +8,7 @@ use App\Http\Controllers\AdminPricingController;
 use App\Http\Controllers\AvailabilityController;
 use App\Http\Controllers\BookingController;
 use App\Http\Controllers\SitemapController;
+use App\Http\Controllers\StayController;
 use App\Http\Controllers\UpdateCardController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\FrontendController;
@@ -32,6 +33,9 @@ Route::get('/', [FrontendController::class, 'home'])->name('home');
 // Route::get('/preview/home-3d', [FrontendController::class, 'homePreview3d'])->name('home-3d-preview');
 // Second concept: the same page with a scroll-driven walk through the estate.
 // Route::get('/preview/home-3d-walk', [FrontendController::class, 'homePreview3dWalk'])->name('home-3d-walk-preview');
+// Keyword x location landing pages (content in resources/data/stays).
+Route::get('/stays', [StayController::class, 'index'])->name('stays');
+Route::get('/stays/{slug}', [StayController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('stays.show');
 Route::get('/about', [FrontendController::class, 'about'])->name('about');
 Route::get('/instructions', [FrontendController::class, 'instructions'])->name('instructions');
 Route::get('/your-hosts', [FrontendController::class, 'yourHosts'])->name('your-hosts');

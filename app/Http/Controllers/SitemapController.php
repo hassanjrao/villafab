@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Support\Seo;
+use App\Support\StayPages;
 use Illuminate\Http\Response;
 
 class SitemapController extends Controller
@@ -64,6 +65,12 @@ class SitemapController extends Controller
                     'changefreq' => $group['changefreq'],
                 ];
             }
+        }
+
+        // Keyword x location stay pages, plus their hub.
+        $urls[] = ['loc' => Seo::absolute('stays'), 'priority' => '0.7', 'changefreq' => 'monthly'];
+        foreach (StayPages::all() as $page) {
+            $urls[] = ['loc' => Seo::absolute($page['path']), 'priority' => '0.6', 'changefreq' => 'monthly'];
         }
 
         return response()

@@ -68,10 +68,20 @@
         ],
     ];
 
-    if (! request()->is('/')) {
+    // Stay pages sit one level deeper, under the /stays hub.
+    if (request()->is('stays/*')) {
         $crumbs['itemListElement'][] = [
             '@type'    => 'ListItem',
             'position' => 2,
+            'name'     => 'Stays',
+            'item'     => \App\Support\Seo::absolute('stays'),
+        ];
+    }
+
+    if (! request()->is('/')) {
+        $crumbs['itemListElement'][] = [
+            '@type'    => 'ListItem',
+            'position' => count($crumbs['itemListElement']) + 1,
             'name'     => trim(str_replace('— Villa Fabulosa', '', $seoTitle)),
             'item'     => $seoCanonical,
         ];

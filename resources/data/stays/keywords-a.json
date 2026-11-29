@@ -1,0 +1,142 @@
+{
+  "luxury-villa": {
+    "keyword": "luxury villa", "display": "Luxury Villa",
+    "heading": "What makes it a luxury villa",
+    "body": ["Luxury here is mostly about space and finish. The estate is a contemporary hillside home with an elegant interior, curated furnishings and views across the valley from every room, so it feels like a private residence rather than a holiday let.", "Outside, the private pool with two Baja shelves and an 8' × 12' spa, the pergola that seats 20 and the outdoor kitchen with two pizza ovens give the group places to spread out. Nothing is shared with other guests."],
+    "amenities": ["pool", "outdoor-kitchen", "bedrooms"],
+    "faq": {"q": "Is the whole villa private to our group?", "a": "Yes. You rent the entire estate, so the pool, spa, game room, sports court and mini golf are for your group only during your stay."}
+  },
+  "luxury-villa-rental": {
+    "keyword": "luxury villa rental", "display": "Luxury Villa Rental",
+    "heading": "What a luxury villa rental here includes",
+    "body": ["Renting Villa Fabulosa means renting the whole estate: seven bedrooms, twelve beds and five and a half bathrooms, plus every indoor and outdoor space on the property. There is no front desk and no shared facilities to book.", "The rental includes the private pool and spa, the game room with arcades and a professional pool table, the 18-hole miniature golf course, the sports court and the outdoor kitchen. Booking direct through this website avoids booking-platform service fees."],
+    "amenities": ["bedrooms", "game-room", "mini-golf"],
+    "faq": {"q": "Can we book this luxury villa rental directly?", "a": "Yes. You can check live availability and book on the Book Now page of this website, which avoids the service fees that booking platforms add."}
+  },
+  "villa-rentals": {
+    "keyword": "villa rentals", "display": "Villa Rentals",
+    "heading": "Why a whole villa beats a block of rooms",
+    "body": ["Most villa rentals are about having a place to yourselves, and that matters most for a group. At Villa Fabulosa the entire estate is yours, so meals, games and late conversations by the pool happen in one place instead of across a hotel corridor.", "The layout helps: shared rooms like the grand room, dining room and kitchen are big enough for everyone, while seven bedrooms give people somewhere quiet to retreat to."],
+    "amenities": ["dining", "bedrooms", "pool"],
+    "faq": {"q": "How many people can stay at the villa?", "a": "Villa Fabulosa sleeps up to 24 guests across 7 bedrooms and 12 beds, with 5.5 bathrooms."}
+  },
+  "luxury-vacation-home-rentals": {
+    "keyword": "luxury vacation home rentals", "display": "Luxury Vacation Home Rentals",
+    "heading": "Luxury with the comforts of home",
+    "body": ["A luxury vacation home should still work like a home. Villa Fabulosa has a chef-scale kitchen, washers and dryers, Keurig coffee machines, a fireplace, a stereo with outdoor speakers and even a printer, so longer stays are as easy as a weekend.", "Guests get a written guide to every appliance and amenity, from the teppanyaki burners and pizza oven to the arcade machines, so nobody spends the first evening working out how things operate."],
+    "amenities": ["kitchen", "outdoor-kitchen", "dining"],
+    "faq": {"q": "Is there laundry at the vacation home?", "a": "Yes. The home has washing machines and dryers, along with a fully equipped kitchen, so it suits longer stays as well as weekends."}
+  },
+  "villa-on-rent": {
+    "keyword": "villa on rent", "display": "Villa on Rent",
+    "heading": "Finding a villa on rent for your dates",
+    "body": ["If you are looking for a villa on rent for a specific weekend or holiday, the quickest step is the live calendar on the Book Now page. It shows open dates and prices for the whole estate, so you can compare options before you contact anyone.", "Because you rent the entire property, there is one booking for the group rather than several reservations to coordinate. One person books, and everyone shares the same pool, kitchen and living spaces."],
+    "amenities": ["bedrooms", "pool", "wineries"],
+    "faq": {"q": "How do I check if the villa is available on my dates?", "a": "Use the live calendar on the Book Now page. It shows which dates are open and the price for your stay before you enter any payment details."}
+  },
+  "luxurious-rentals": {
+    "keyword": "luxurious rentals", "display": "Luxurious Rentals",
+    "heading": "The details that make a rental feel luxurious",
+    "body": ["Luxurious rentals are defined by the small things as much as the size. Here that means a spa beside the pool, a dedicated bridal suite for getting ready, hundreds of outdoor lights that turn the grounds into an evening setting, and views of balloons over the vineyards in the morning.", "Inside, an elegant interior with contemporary decor and carefully chosen furnishings keeps the whole house feeling considered rather than generic."],
+    "amenities": ["pool", "bridal-suite", "outdoor-kitchen"],
+    "faq": {"q": "Does the rental have a hot tub?", "a": "Yes. The private pool has an 8' × 12' spa alongside it, and both are for your group only."}
+  },
+  "luxury-villa-vacation-rentals": {
+    "keyword": "luxury villa vacation rentals", "display": "Luxury Villa Vacation Rentals",
+    "heading": "Planning a few days at a luxury villa",
+    "body": ["A luxury villa vacation works best when the days have a loose shape. A typical stay mixes slow mornings by the pool, an afternoon of tastings at a few of the 55-plus nearby wineries and evenings around the outdoor kitchen and pergola.", "On days you would rather not drive anywhere, the estate fills the time on its own: mini golf, pickleball, the game room and a long lunch outside."],
+    "amenities": ["wineries", "mini-golf", "outdoor-kitchen"],
+    "faq": {"q": "How many days should we book?", "a": "Many groups book a long weekend, while families often stay longer. The live calendar on the Book Now page shows the dates available and the price for the length of stay you choose."}
+  },
+  "exclusive-villa-rentals": {
+    "keyword": "exclusive villa rentals", "display": "Exclusive Villa Rentals",
+    "heading": "Exclusive use, from the gate to the pool",
+    "body": ["Exclusive villa rentals mean nobody else uses the property while you are there. At Villa Fabulosa the pool, spa, game room, sports court, mini golf and outdoor kitchen are reserved for your group for the whole stay.", "The hillside position adds to that sense of privacy: the pool area is very private, and the grounds look out over the valley rather than onto neighbouring houses."],
+    "amenities": ["pool", "sports", "mini-golf"],
+    "faq": {"q": "Will we share any facilities with other guests?", "a": "No. You rent the whole estate, so every facility on the property is for your group only."}
+  },
+  "rent-luxury-houses": {
+    "keyword": "rent luxury houses", "display": "Rent Luxury Houses",
+    "heading": "Renting a luxury house instead of hotel rooms",
+    "body": ["When a group rents a luxury house, the money that would go on several hotel rooms buys one shared home instead. Villa Fabulosa gives everyone their own bedroom space while keeping the kitchen, dining room and outdoor areas as the place the group actually spends time together.", "It also means no restaurant reservations for 20 every night. The indoor and outdoor kitchens make it easy to cook, or to bring in an approved caterer for a special dinner."],
+    "amenities": ["kitchen", "dining", "bedrooms"],
+    "faq": {"q": "Can we bring in a caterer?", "a": "Yes. Catered events are welcome, provided the catering company is an approved vendor of Villa Fabulosa. Contact the host to discuss options."}
+  },
+  "villa-in-rent": {
+    "keyword": "villa in rent", "display": "Villa for Rent",
+    "heading": "A villa for rent, booked in one step",
+    "body": ["Searching for a villa in rent usually means you want a whole property, not a room. Villa Fabulosa is rented as one estate, so a single booking covers all seven bedrooms and every amenity on the grounds.", "Before booking, read the House Rules and contact the host with any questions. Events need a stay of at least two nights and carry a separate event fee, so mention any celebration plans early."],
+    "amenities": ["bedrooms", "events", "pool"],
+    "faq": {"q": "Are there rules we should read before booking?", "a": "Yes. Please read the House Rules before you book and contact the host with any questions. Events require a stay of at least two nights and an event fee."}
+  },
+  "large-vacation-rental": {
+    "keyword": "large vacation rental", "display": "Large Vacation Rental",
+    "heading": "How a large vacation rental sleeps 24",
+    "body": ["The challenge with a large vacation rental is fitting everyone comfortably, not just counting beds. Villa Fabulosa spreads 12 beds across 7 bedrooms, with 5.5 bathrooms, so mornings do not turn into a queue.", "The floor plan on this site shows how the bedrooms and shared rooms connect, which makes it easier to plan who sleeps where before you arrive."],
+    "amenities": ["bedrooms", "dining", "game-room"],
+    "faq": {"q": "Can I see the floor plan before booking?", "a": "Yes. The Floor Plan page shows how the 7 bedrooms, 5.5 bathrooms and shared living spaces are laid out."}
+  },
+  "luxury-villa-holidays": {
+    "keyword": "luxury villa holidays", "display": "Luxury Villa Holidays",
+    "heading": "A luxury villa holiday in every season",
+    "body": ["Wine country changes through the year, and so does a villa holiday here. Warm months centre on the pool and long evenings under the pergola; cooler months bring cosy nights by the fireplace and gas heaters, and tasting rooms that are quieter than in peak season.", "The valley's year-round breezes keep evenings outside comfortable for much of the year."],
+    "amenities": ["pool", "outdoor-kitchen", "wineries"],
+    "faq": {"q": "Is the villa good outside summer?", "a": "Yes. The home has a fireplace and outdoor gas heaters, and the wineries, balloon flights and Old Town Temecula are open well beyond the summer months."}
+  },
+  "large-family-vacation-rentals": {
+    "keyword": "large family vacation rentals", "display": "Large Family Vacation Rentals",
+    "heading": "Built for big, multi-generation families",
+    "body": ["Large family vacation rentals need to work for grandparents and toddlers at the same time. The estate has a play area for children, a game room teenagers will not leave, and a quiet pergola and pool deck for everyone else.", "Seven bedrooms let each branch of the family have its own space, while the dining room and grand room bring everyone together for meals."],
+    "amenities": ["mini-golf", "game-room", "sports"],
+    "faq": {"q": "Is the villa suitable for young children?", "a": "Yes. There is a play area for kids, mini golf and a game room. As with any home with a pool, children should be supervised around the water."}
+  },
+  "large-group-vacation-rentals": {
+    "keyword": "large group vacation rentals", "display": "Large Group Vacation Rentals",
+    "heading": "For friend groups, reunions and milestone trips",
+    "body": ["Large group vacation rentals often come down to whether there is enough to do without leaving. Villa Fabulosa has an 18-hole mini golf course, a pickleball and basketball court, bocce, volleyball, a game room with arcades and a professional pool table, plus the pool and spa.", "That keeps a group of 20-plus entertained between winery visits, and gives people with different interests something to do at the same time."],
+    "amenities": ["sports", "game-room", "mini-golf"],
+    "faq": {"q": "What is there to do at the villa without leaving?", "a": "There is a pool and spa, 18-hole mini golf, a pickleball and basketball court, bocce, volleyball and badminton, a game room with arcades and a pool table, and an outdoor kitchen with pizza ovens."}
+  },
+  "large-house-to-rent": {
+    "keyword": "large house to rent", "display": "Large House to Rent",
+    "heading": "Room to spread out",
+    "body": ["A large house to rent is only useful if the space is well arranged. Here, the shared spaces sit at the centre: a grand room, a dining room and a chef-scale kitchen, with the pergola and outdoor kitchen just outside.", "Bedrooms are spread across the home, so early risers and night owls are not on top of each other, and the 5.5 bathrooms take the pressure off the morning."],
+    "amenities": ["dining", "kitchen", "bedrooms"],
+    "faq": {"q": "How big is the house?", "a": "It has 7 bedrooms, 12 beds and 5.5 bathrooms, sleeping up to 24 guests, plus a grand room, dining room, kitchen and game room."}
+  },
+  "rent-a-mansion-for-a-weekend": {
+    "keyword": "rent a mansion for a weekend", "display": "Rent a Mansion for a Weekend",
+    "heading": "A mansion weekend, from Friday to Sunday",
+    "body": ["To rent a mansion for a weekend and actually enjoy it, keep the plan simple. Arrive Friday, light the pizza ovens and settle in. Spend Saturday morning on mini golf and the pool, then head out for an afternoon of tastings. Sunday is for a slow brunch under the pergola before the drive home.", "If the weekend includes a party, events need at least two nights and an event fee, so plan a Friday-to-Sunday stay."],
+    "amenities": ["outdoor-kitchen", "mini-golf", "wineries"],
+    "faq": {"q": "Can we host a party during a weekend stay?", "a": "Private events are possible when you book at least two nights. An event fee applies: $750 for up to 50 guests or $1,500 for over 50, including a parking attendant. Contact the host first."}
+  },
+  "luxury-holiday-rentals": {
+    "keyword": "luxury holiday rentals", "display": "Luxury Holiday Rentals",
+    "heading": "Big holidays under one roof",
+    "body": ["Thanksgiving, Christmas and New Year are when luxury holiday rentals earn their keep, because the whole extended family can be in one place. The chef-scale kitchen and dining room are sized for a holiday meal for a big group, and the outdoor kitchen takes overflow cooking outside.", "Between meals, the game room, mini golf and fireplace give everyone something to do."],
+    "amenities": ["kitchen", "dining", "game-room"],
+    "faq": {"q": "Can we cook a holiday meal for a large group?", "a": "Yes. The indoor kitchen is equipped to cater for up to 24 guests, and the outdoor kitchen has two pizza ovens, a teppanyaki grill and a BBQ for extra capacity."}
+  },
+  "private-villas-to-rent": {
+    "keyword": "private villas to rent", "display": "Private Villas to Rent",
+    "heading": "Privacy you can feel",
+    "body": ["Among private villas to rent, the deciding factor is often the outdoor space. Villa Fabulosa's pool area is very private, set on a hillside with valley views, and the grounds are for your group alone.", "Inside, the bedrooms offer quiet retreats, while the bridal suite gives a wedding party a private place to get ready."],
+    "amenities": ["pool", "bridal-suite", "bedrooms"],
+    "faq": {"q": "How private is the pool area?", "a": "The pool area is described by the hosts as very private, and it is used only by your group during your stay."}
+  },
+  "group-vacation-rentals": {
+    "keyword": "group vacation rentals", "display": "Group Vacation Rentals",
+    "heading": "Shared spaces that make a group trip work",
+    "body": ["Group vacation rentals live or die by their gathering spaces. The pergola seats 20 for meals outside, the dining room and grand room bring everyone in at night, and the game room absorbs the energy of the competitive ones.", "For companies, a coached team bonding programme for groups of 16 to 40 can be added, with all props and medals included."],
+    "amenities": ["outdoor-kitchen", "game-room", "team-bonding"],
+    "faq": {"q": "Is the villa suitable for a company group?", "a": "Yes. Groups of 16 to 40 can add a coached team bonding programme, and the living, dining and outdoor spaces suit offsites and retreats."}
+  },
+  "large-villa-holidays": {
+    "keyword": "large villa holidays", "display": "Large Villa Holidays",
+    "heading": "A longer stay for a big group",
+    "body": ["Large villa holidays of a week or more need a home that keeps working after day three. Laundry, a well-equipped kitchen and a written guide to every appliance make the estate easy to live in.", "Longer stays also leave time to explore beyond the Winery Loop: Old Town Temecula, balloon flights at dawn and golf, all within a short drive."],
+    "amenities": ["kitchen", "wineries", "pool"],
+    "faq": {"q": "Is the villa practical for a week-long stay?", "a": "Yes. It has washers and dryers, a fully equipped kitchen and a guest guide for every appliance, so longer stays are straightforward."}
+  }
+}
