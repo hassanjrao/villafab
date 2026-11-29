@@ -40,7 +40,7 @@ Covered patio at dusk with wicker seating and a fire table, with pool and puttin
 
 Original prompt: [prompt.txt](prompt.txt). Historical creative review: [review.json](review.json). Current structured state: [metadata.json](metadata.json). Publication evidence: [28 October batch](../../batch-2026-10-28.json). The original scheduled submission is retained as history in metadata.json and the calendar record.
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Saved board: [Resort-Style Pool & Outdoor Living](https://www.pinterest.com/VillaFabulosa/resort-style-pool-outdoor-living/).
 

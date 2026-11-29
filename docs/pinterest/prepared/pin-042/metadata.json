@@ -61,8 +61,8 @@
   "planned_board_url": "https://www.pinterest.com/VillaFabulosa/corporate-retreats-private-getaways/",
   "board_assignment_reason": "Source-photo family 3 matches board 5; each board receives three source families with five variations each.",
   "board_schedule_plan_file": "docs/pinterest/board-schedule-plan-2026-10-27.json",
-  "planned_publication_local": "2026-11-19T10:00:00+05:00",
-  "planned_publication_utc": "2026-11-19T05:00:00.000Z",
+  "planned_publication_local": "2026-11-20T10:00:00+05:00",
+  "planned_publication_utc": "2026-11-20T05:00:00.000Z",
   "schedule_order": 55,
   "platform_schedule_state": "planned_not_submitted",
   "saved_schedule_verified": false,
@@ -72,5 +72,5 @@
   "scheduled_pin_id": null,
   "original_planned_publication_local": "2026-11-15T10:00:00+05:00",
   "original_planned_publication_utc": "2026-11-15T05:00:00.000Z",
-  "rebase_note": "Shifted +3 days on 2026-11-03 and +1 day on 2026-11-08 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged."
+  "rebase_note": "Shifted +3 days on 2026-11-03, +1 day on 2026-11-08 and +1 day on 2026-11-12 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged."
 }

@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-13",
+  "timezone": "Asia/Karachi",
+  "verified_at_utc": "2026-11-13 16:01:09 UTC",
+  "status": "synced_and_readback_verified",
+  "connectors": "Google Sheets and Google Docs editor connectors (claude.ai); Google Drive used only for read-only permission readback",
+  "authoritative_sources": [
+    "docs/pinterest/setup-2026-11-13.json",
+    "docs/pinterest/board-schedule-plan-2026-10-27.json",
+    "docs/pinterest/batch-2026-11-13.json",
+    "docs/pinterest/prepared/pin-NNN/metadata.json",
+    "docs/pinterest/WORKFLOW.md",
+    "docs/pinterest/POSTING-LOG.md"
+  ],
+  "previous_cloud_receipt": "docs/pinterest/setup-cloud-sync-2026-11-12.json",
+  "pre_sync_state": "Sheet: Boards A1:L6, Prepared Queue status column B (64 records, 34/10/20), Schedule A1:C63 (32/10/20) and every full row about to change (Queue rows 14, 34-37, 46-51; Schedule rows 34-36 and 44-46; Pins/Performance ending at row 46 with 072) matched the 12 November post-sync state. Doc revisionId equalled the 12 November revision_after. No outside edits were found. Large full-tab reads timed out repeatedly on the connector this session, so unaffected Queue/Schedule detail rows were not re-read in full.",
+  "campaign_counts": {
+    "published": 48,
+    "future_scheduled": 10,
+    "prepared_not_scheduled": 17,
+    "historical_saved_schedules": 45
+  },
+  "spreadsheet": {
+    "id": "14MKMtjdMdPHqVvackdM6Gcn34C0YWOY4fBVUTh9VtTE",
+    "url": "https://docs.google.com/spreadsheets/d/14MKMtjdMdPHqVvackdM6Gcn34C0YWOY4fBVUTh9VtTE/edit",
+    "edited_in_place": true,
+    "tabs": {
+      "Pins": {
+        "sheet_id": 1772117377,
+        "range": "A1:V49",
+        "records": 48,
+        "new_rows": "47-49 (056, 024, 061)"
+      },
+      "Performance": {
+        "sheet_id": 173001004,
+        "range": "A1:J49",
+        "records": 48,
+        "measurements_blank": true
+      },
+      "Prepared Queue": {
+        "sheet_id": 1436571161,
+        "range": "A1:Z65",
+        "records": 64,
+        "published": 37,
+        "scheduled": 10,
+        "prepared": 17
+      },
+      "Boards": {
+        "sheet_id": 1304598349,
+        "range": "A1:L6",
+        "records": 5,
+        "counts_published_scheduled_backlog": {
+          "board_1": [
+            9,
+            2,
+            4
+          ],
+          "board_2": [
+            9,
+            3,
+            3
+          ],
+          "board_3": [
+            10,
+            2,
+            3
+          ],
+          "board_4": [
+            11,
+            1,
+            3
+          ],
+          "board_5": [
+            9,
+            2,
+            4
+          ]
+        }
+      },
+      "Schedule": {
+        "sheet_id": 1904913508,
+        "range": "A1:AB63",
+        "records": 62,
+        "published": 35,
+        "scheduled": 10,
+        "planned": 17,
+        "note": "D:E hold the rebased planned instants (unchanged on 13 November); AA:AB pre-rebase originals were read back unchanged for the six affected rows and not rewritten."
+      }
+    },
+    "write_method": "One typed batchUpdate of 49 requests: Pins/Performance rows 47-49 formatted from row 46 (PASTE_FORMAT) and filled with typed string/date-serial values and link metadata (no formulas); Prepared Queue B and T:Y for the six affected Pins; Schedule C, G:K, Q:V and Z for the six affected Pins; Boards H:J counts.",
+    "readback": {
+      "scope": "Targeted post-write readback: Pins A46:V50, Performance A46:J50, Prepared Queue B1:B65 and T46:X51, Schedule C1:C63, F44:V46 and T34:AB36, Boards A1:J6.",
+      "cells_compared": 394,
+      "mismatches": 0,
+      "status_counts": {
+        "Prepared_Queue": {
+          "Published": 37,
+          "Scheduled": 10,
+          "Prepared": 17
+        },
+        "Schedule": {
+          "Published": 35,
+          "Scheduled": 10,
+          "Planned": 17
+        }
+      },
+      "formatting": "New rows copy the row-46 format with 220 px (Pins) / 21 px (Performance) row heights; dates display as 12/13 Nov 2026; basic filters extended to Pins A1:V49 and Performance A1:J49; row 46 (072) unchanged; row 50 empty."
+    },
+    "sharing": "Owner plus anyone/reader (readback 2026-11-13); no sharing changes"
+  },
+  "document": {
+    "id": "1B-CN1gnRRRtuwjpHpgpw_hlzG7vL3c6LucCg4sGoaUU",
+    "url": "https://docs.google.com/document/d/1B-CN1gnRRRtuwjpHpgpw_hlzG7vL3c6LucCg4sGoaUU",
+    "tab_id": "t.0",
+    "revision_before": "AHj4eMRnDCd2Kf2xiz-k-mmvXbaldrXvMwbRs0C9tViGE6QbHsODmR5m6embgRQ7gKBTuQflvOOmi-B4jUdNkG99MmaxJQYRcHx6ErJ9s_lt",
+    "revision_after": "AHj4eMSvlOebp-Uvm_zV7knwrrDUxMb_ICtdCJ2DPnfmeUBVkQ-bUH6LbUdrUXWXM1T_jY8yeBGmAX2o1T8WfOWRIGNWENS97GVPptUdVeEs",
+    "edited_in_place": true,
+    "write_method": "Two revision-guarded batches: (1) 24 minimal-span text replacements in 21 paragraphs, 3 new NORMAL_TEXT paragraphs (13 November continuation, reconciliation and completed verification) and 9 table rows (3 per posting-log table), all in descending index order; (2) 42 cells filled with 3 Open Pin links and Courier New code spans.",
+    "readback": {
+      "paragraphs_before": 186,
+      "paragraphs_after": 189,
+      "paragraphs_unchanged_verbatim": 165,
+      "paragraphs_intentionally_changed": 21,
+      "new_paragraphs": 3,
+      "tables": 5,
+      "table_cells_before": 670,
+      "table_cells_after": 712,
+      "existing_table_rows_preserved_exactly": true,
+      "new_table_cells_verified_text_and_style": 42,
+      "posting_log_tables_rows": 49,
+      "named_headings_incl_title_subtitle": 24,
+      "hyperlink_runs_before": 60,
+      "hyperlink_runs_after": 63,
+      "style_note": "Verifier flagged the three filename cells because their cell newline inherits Courier New; the runs are identical to existing rows 44-45."
+    },
+    "visual_check_scope": "Native structure/style metadata only; no Google-rendered page view. No rendered page-fit claim.",
+    "sharing": "Owner-only (readback 2026-11-13); no sharing changes"
+  },
+  "next_backlog": {
+    "id": "074",
+    "planned_publication_local": "2026-11-17T10:00:00+05:00",
+    "planned_publication_utc": "2026-11-17T05:00:00.000Z"
+  },
+  "pinterest_changes": "None during this cloud sync. The Pinterest reconciliation and refill are recorded separately in setup-2026-11-13.json.",
+  "performance_data_collected": false,
+  "credentials_recorded": false
+}

@@ -2,19 +2,38 @@
 
 Native Google Doc: https://docs.google.com/document/d/1B-CN1gnRRRtuwjpHpgpw_hlzG7vL3c6LucCg4sGoaUU
 
-> **Synced in place to the 8 November 2026 checkpoint (Asia/Karachi).** The Doc now records **35 published, 10 future Scheduled and 30 Prepared**, with 32 historical saved schedules, matching [setup-2026-11-08.json](setup-2026-11-08.json), [batch-2026-11-03.json](batch-2026-11-03.json) and [batch-2026-11-08.json](batch-2026-11-08.json). Same file and link; see [setup-cloud-sync-2026-11-08.json](setup-cloud-sync-2026-11-08.json).
+> **Synced in place to the 13 November 2026 checkpoint (Asia/Karachi).** The Doc now records **48 published, 10 future Scheduled and 17 Prepared**, with 45 historical saved schedules, matching [setup-2026-11-13.json](setup-2026-11-13.json) and [batch-2026-11-13.json](batch-2026-11-13.json). Same file and link; see [setup-cloud-sync-2026-11-13.json](setup-cloud-sync-2026-11-13.json).
 
 - Title: Villa Fabulosa — Pinterest Rules & Posting Log.
 - Created: 2026-10-19 (Asia/Karachi).
-- Last updated: 2026-11-08 (Asia/Karachi).
+- Last updated: 2026-11-13 (Asia/Karachi).
 - Location: My Drive / ChatGPT, beside the Pinterest tracking Sheet.
 - Document ID: `1B-CN1gnRRRtuwjpHpgpw_hlzG7vL3c6LucCg4sGoaUU`.
 - Source files: `WORKFLOW.md` and `POSTING-LOG.md`, combined into one native document.
 - Sharing: owner user only in metadata readback; no public or additional sharing was added.
-- Last verified cloud state (2026-11-08): **35 published, 10 future Scheduled and 30 Prepared**, with 32 historical saved schedules; the 3 and 8 November reconciliations, both whole-day backlog rebases and the 8 November builder stall are recorded. Next backlog **056**, planned **2026-11-11T20:00:00+05:00**; next unused creative ID **076**.
-- Previous verified cloud state (2026-10-28): **15 published, 10 future Scheduled and 50 Prepared**, with twelve historical saved schedules. Domain claimed; five public boards created; all original thirteen campaign Pins redistributed with URLs preserved. Pins 014/064 were publicly reconciled after automatic publication on 2026-10-28; their saved manual AI is Off and no public badge was observed at that check. Next backlog **057**, planned **2026-11-01T10:00:00+05:00**; next unused creative ID **076**. Standing authorization covers rolling scheduling as capacity opens.
+- Last verified cloud state (2026-11-13): **48 published, 10 future Scheduled and 17 Prepared**, with 45 historical saved schedules; the 3, 8, 12 and 13 November reconciliations, all three whole-day backlog rebases and both builder stalls are recorded. Next backlog **074**, planned **2026-11-17T10:00:00+05:00**; next unused creative ID **076**.
+- Previous verified cloud state (2026-11-12): **45 published, 10 future Scheduled and 20 Prepared**, with 42 historical saved schedules. Next backlog then **047**.
+- Older verified cloud state (2026-11-08): **35 published, 10 future Scheduled and 30 Prepared**, with 32 historical saved schedules. Next backlog then **056**.
+- Earlier verified cloud state (2026-10-28): **15 published, 10 future Scheduled and 50 Prepared**, with twelve historical saved schedules. Domain claimed; five public boards created; all original thirteen campaign Pins redistributed with URLs preserved. Pins 014/064 were publicly reconciled after automatic publication on 2026-10-28; their saved manual AI is Off and no public badge was observed at that check. Next backlog **057**, planned **2026-11-01T10:00:00+05:00**; next unused creative ID **076**. Standing authorization covers rolling scheduling as capacity opens.
 
 ## Verification
+
+### 2026-11-13 checkpoint sync
+
+The Doc revision still matched the 12 November receipt, so no outside edits were present. Two revision-guarded native updates followed:
+1. **24 minimal-span text replacements in 21 paragraphs**, **three new paragraphs** (the 13 November continuation, reconciliation and completed-verification entries) and **3 rows** inserted into each of the three posting-log tables, applied in descending index order.
+2. Those **42 cells** filled from [POSTING-LOG.md](POSTING-LOG.md), with "Open Pin" links and Courier New hashtag/filename spans.
+
+The final readback found **165 of 186 original paragraphs unchanged**, exactly the 21 intended paragraphs changed and the three new paragraphs present verbatim. All earlier table rows were preserved exactly, and the new cells match their source text and styling (the filename cells' newline inherits Courier New exactly as in the earlier rows). Table cells went from **670 to 712**, all 24 named headings remain, and hyperlink runs went from **60 to 63**. Drive permission readback shows the Doc still owner-only; no sharing changed. No rendered page-fit claim is made. See [setup-cloud-sync-2026-11-13.json](setup-cloud-sync-2026-11-13.json).
+
+### 2026-11-12 checkpoint sync
+
+The Doc revision still matched the 8 November receipt, so no outside edits were present. Three revision-guarded native updates followed:
+1. **27 minimal-span text replacements in 21 paragraphs** for counts, dates, next IDs and status lists, plus **three new paragraphs**: the 12 November continuation, reconciliation and completed-verification entries. Where facts were unchanged, the Doc's existing wording was kept.
+2. **10 rows** inserted into each of the three posting-log tables.
+3. Those **140 cells** filled from [POSTING-LOG.md](POSTING-LOG.md), with "Open Pin" links and Courier New hashtag/filename spans.
+
+The final readback found **162 of 183 original paragraphs unchanged**, exactly the 21 intended paragraphs changed and the three new paragraphs present verbatim. All earlier table rows were preserved exactly, and the new cells match their source text and styling (including the inherited Courier New cell newline used by the earlier rows). Table cells went from **530 to 670**, all 24 named headings remain, and hyperlink runs went from **50 to 60**. Drive permission readback shows the Doc still owner-only; no sharing changed. No rendered page-fit claim is made. See [setup-cloud-sync-2026-11-12.json](setup-cloud-sync-2026-11-12.json).
 
 ### 2026-11-08 checkpoint sync
 

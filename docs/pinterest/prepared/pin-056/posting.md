@@ -1,6 +1,8 @@
 # Pin 056
 
-Status: Prepared locally; calendar slot planned but not submitted to Pinterest because the native queue is full.
+Status: Published on 2026-11-12; current board verified on 2026-11-13.
+
+Public Pin: [View on Pinterest](https://www.pinterest.com/pin/743868063501598176/)
 
 Image: [pin-056.png](pin-056.png)
 
@@ -24,21 +26,24 @@ Illuminated pool and modern white courtyard at dusk, with lounge seating and sur
 
 - Keyword: rent a mansion for a weekend (A17)
 - Target: Southern California. Property in Temecula, Riverside County, Southern California.
-- Planned board: Resort-Style Pool & Outdoor Living
+- Saved board: Resort-Style Pool & Outdoor Living
 - Overlay headline: Discover Your Stay | VillaFabulosa.com
-- Headline adaptation: Replaced "Skip Platform Fees | Book Direct" with "Discover Your Stay | VillaFabulosa.com" because the fee exemption is unverified.
 - Source: public/frontend/imgs/photos-for-vrbo/villa-fabulosa-pool-01.webp
 - Creative variation: 4; source family 1
-- Manual AI disclosure preference for later posting: Off; no saved platform setting yet. Pinterest may apply an automatic AI badge.
-- Native topics: choose relevant options if offered at publication.
-- Published URL, posted date and performance: blank until actually posted/measured.
+- Posted date: 2026-11-12; timezone: Asia/Karachi. Native scheduled date (2026-11-12T20:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-13; the exact actual publication timestamp is not exposed.
+- Manual AI disclosure: Off, exact saved public setting checked after reload.
+- Public AI-modified badge: Not observed at the dated verification.
+- Ad-only: Off, saved public setting verified.
+- Saved fields checked: title, description, destination, board, manual_ai_disclosure, alt_text, ad_only.
+- Native topics: Three description hashtags saved and verified; no native topic tags added.
+- Performance metrics remain blank until measured.
 
-Full generation prompt: [prompt.txt](prompt.txt). Asset review: [review.json](review.json). Exact structured fields: [metadata.json](metadata.json).
+Original prompt: [prompt.txt](prompt.txt). Historical creative review: [review.json](review.json). Current structured state: [metadata.json](metadata.json). Publication evidence: [13 November batch](../../batch-2026-11-13.json). The original scheduled submission is retained as history in metadata.json and the calendar record.
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
-Planned board: [Resort-Style Pool & Outdoor Living](https://www.pinterest.com/VillaFabulosa/resort-style-pool-outdoor-living/).
+Saved board: [Resort-Style Pool & Outdoor Living](https://www.pinterest.com/VillaFabulosa/resort-style-pool-outdoor-living/).
 
-Planned calendar slot: **2026-11-11T20:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-11T15:00:00.000Z. Original slot 2026-11-07T20:00:00+05:00. Shifted +3 days on 2026-11-03 and +1 day on 2026-11-08 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. This is a plan only; no native schedule, posted date or public URL exists for this Pin. Refill the rolling queue when capacity opens.
+Existing Pin URL and posted date preserved. Current board was saved and checked after reload on 2026-11-13.
 
 Current platform evidence: [board and scheduling record](../../board-schedule-plan-2026-10-27.json). All artwork, prompt and review.json files remain unchanged. review.json is the original 26 October creative-review snapshot; current publication/schedule state is in metadata.json.

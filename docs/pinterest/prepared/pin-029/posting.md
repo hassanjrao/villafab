@@ -1,6 +1,6 @@
 # Pin 029
 
-Status: Prepared locally; calendar slot planned but not submitted to Pinterest because the native queue is full.
+Status: Scheduled in Pinterest for 2026-11-15T20:00:00+05:00 (Asia/Karachi); native schedule verified on 2026-11-12. Not published yet.
 
 Image: [pin-029.png](pin-029.png)
 
@@ -29,16 +29,20 @@ Bedroom with a white bed, navy cover, gray blinds, blue abstract artwork and woo
 - Headline adaptation: Replaced "Master Suites" with "Bedrooms" because multiple master suites are unconfirmed.
 - Source: public/frontend/imgs/photos-for-vrbo/villa-fabulosa-54-bedroom.webp
 - Creative variation: 3; source family 9
-- Manual AI disclosure preference for later posting: Off; no saved platform setting yet. Pinterest may apply an automatic AI badge.
-- Native topics: choose relevant options if offered at publication.
+- Manual AI disclosure: Off checked before submission; saved toggle unavailable in the scheduled-Pin UI, so its saved state is unverified.
+- Native topics: no saved native-topic verification recorded. Description hashtags saved and verified.
 - Published URL, posted date and performance: blank until actually posted/measured.
 
 Full generation prompt: [prompt.txt](prompt.txt). Asset review: [review.json](review.json). Exact structured fields: [metadata.json](metadata.json).
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
-Planned board: [Villa Fabulosa | Luxury Estate & Resort Amenities](https://www.pinterest.com/VillaFabulosa/villa-fabulosa-luxury-estate-resort-amenities/).
+Saved board: [Villa Fabulosa | Luxury Estate & Resort Amenities](https://www.pinterest.com/VillaFabulosa/villa-fabulosa-luxury-estate-resort-amenities/).
 
-Planned calendar slot: **2026-11-14T20:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-14T15:00:00.000Z. Original slot 2026-11-10T20:00:00+05:00. Shifted +3 days on 2026-11-03 and +1 day on 2026-11-08 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. This is a plan only; no native schedule, posted date or public URL exists for this Pin. Refill the rolling queue when capacity opens.
+Native Pinterest schedule: **2026-11-15T20:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-15T15:00:00.000Z. Native queue item ID: 4028562813703112192. Saved schedule verified on 2026-11-12. Original slot 2026-11-10T20:00:00+05:00. Shifted +3 days on 2026-11-03, +1 day on 2026-11-08 and +1 day on 2026-11-12 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. Posted date and public Pin URL remain blank until publication is observed.
 
 Current platform evidence: [board and scheduling record](../../board-schedule-plan-2026-10-27.json). All artwork, prompt and review.json files remain unchanged. review.json is the original 26 October creative-review snapshot; current publication/schedule state is in metadata.json.
+
+Owner-only schedule preview: https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028562813703112192/
+
+Saved after reload: title, description, destination, board, date and time. Alt text, manual AI/person controls and Ad-only were checked before submission only and are unavailable in the saved scheduled-Pin UI. Their saved state is not claimed verified.

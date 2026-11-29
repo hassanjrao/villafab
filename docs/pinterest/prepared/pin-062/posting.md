@@ -35,10 +35,10 @@ Game room with the source photograph's arcade cabinets and indoor games. The gra
 
 Full generation prompt: [prompt.txt](prompt.txt). Asset review: [review.json](review.json). Exact structured fields: [metadata.json](metadata.json).
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Planned board: [Group Vacation Home & Family Reunion Ideas](https://www.pinterest.com/VillaFabulosa/group-vacation-home-family-reunion-ideas/).
 
-Planned calendar slot: **2026-11-17T15:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-17T10:00:00.000Z. Original slot 2026-11-13T15:00:00+05:00. Shifted +3 days on 2026-11-03 and +1 day on 2026-11-08 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. This is a plan only; no native schedule, posted date or public URL exists for this Pin. Refill the rolling queue when capacity opens.
+Planned calendar slot: **2026-11-18T15:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-18T10:00:00.000Z. Original slot 2026-11-13T15:00:00+05:00. Shifted +3 days on 2026-11-03, +1 day on 2026-11-08 and +1 day on 2026-11-12 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. This is a plan only; no native schedule, posted date or public URL exists for this Pin. Refill the rolling queue when capacity opens.
 
 Current platform evidence: [board and scheduling record](../../board-schedule-plan-2026-10-27.json). All artwork, prompt and review.json files remain unchanged. review.json is the original 26 October creative-review snapshot; current publication/schedule state is in metadata.json.

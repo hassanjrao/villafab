@@ -41,7 +41,7 @@ Outdoor blue multi-use sport court with basketball hoops and net beside putting 
 
 Full generation prompt: [prompt.txt](prompt.txt). Asset review: [review.json](review.json). Exact structured fields: [metadata.json](metadata.json). The prompt and visual review retain the original 26 October preparation history. review.json is a historical creative-review snapshot; current publication state is in metadata.json and the 27 October batch record.
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Saved board: [Temecula Wine Country Vacation Rental](https://www.pinterest.com/VillaFabulosa/temecula-wine-country-vacation-rental/).
 

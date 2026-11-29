@@ -40,7 +40,7 @@ Elevated view of individual green miniature-golf lanes on gray gravel, edged by 
 
 Original prompt: [prompt.txt](prompt.txt). Historical creative review: [review.json](review.json). Current structured state: [metadata.json](metadata.json). Publication evidence: [3 November batch](../../batch-2026-11-03.json). The original scheduled submission is retained as history in metadata.json and the calendar record.
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Saved board: [Group Vacation Home & Family Reunion Ideas](https://www.pinterest.com/VillaFabulosa/group-vacation-home-family-reunion-ideas/).
 

@@ -1,6 +1,8 @@
 # Pin 073
 
-Status: Scheduled in Pinterest for 2026-11-08T20:00:00+05:00 (Asia/Karachi); native schedule verified on 2026-11-08. Not published yet.
+Status: Published on 2026-11-08; current board verified on 2026-11-12.
+
+Public Pin: [View on Pinterest](https://www.pinterest.com/pin/743868063501525347/)
 
 Image: [pin-073.png](pin-073.png)
 
@@ -24,25 +26,24 @@ Covered outdoor lounge with wicker seating and the actual surrounding courtyard 
 
 - Keyword: large villa holidays (A21)
 - Target: Southern California. Property in Temecula, Riverside County, Southern California.
-- Planned board: Corporate Retreats & Private Getaways
+- Saved board: Corporate Retreats & Private Getaways
 - Overlay headline: Private Estate Luxury
-- Headline adaptation: Shortened "Scenic Views & Private Estate Luxury" to "Private Estate Luxury" to focus on the selected covered-patio lounge photograph.
 - Source: public/frontend/imgs/photos-for-vrbo/villa-fabulosa-pergola.webp
 - Creative variation: 5; source family 3
-- Manual AI disclosure: Off checked before submission; saved toggle unavailable in the scheduled-Pin UI, so its saved state is unverified.
-- Native topics: no saved native-topic verification recorded. Description hashtags saved and verified.
-- Published URL, posted date and performance: blank until actually posted/measured.
+- Posted date: 2026-11-08; timezone: Asia/Karachi. Native scheduled date (2026-11-08T20:00:00+05:00). The Pin had left the native queue and was first observed public on 2026-11-12; the exact actual publication timestamp is not exposed.
+- Manual AI disclosure: Off, exact saved public setting checked after reload.
+- Public AI-modified badge: Not observed at the dated verification.
+- Ad-only: Off, saved public setting verified.
+- Saved fields checked: title, description, destination, board, manual_ai_disclosure, alt_text, ad_only.
+- Native topics: Three description hashtags saved and verified; no native topic tags added.
+- Performance metrics remain blank until measured.
 
-Full generation prompt: [prompt.txt](prompt.txt). Asset review: [review.json](review.json). Exact structured fields: [metadata.json](metadata.json).
+Original prompt: [prompt.txt](prompt.txt). Historical creative review: [review.json](review.json). Current structured state: [metadata.json](metadata.json). Publication evidence: [12 November batch](../../batch-2026-11-12.json). The original scheduled submission is retained as history in metadata.json and the calendar record.
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Saved board: [Corporate Retreats & Private Getaways](https://www.pinterest.com/VillaFabulosa/corporate-retreats-private-getaways/).
 
-Native Pinterest schedule: **2026-11-08T20:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-08T15:00:00.000Z. Native queue item ID: 4016167335013692352. Saved schedule verified on 2026-11-08. Original slot 2026-11-04T20:00:00+05:00. Shifted +3 days on 2026-11-03 and +1 day on 2026-11-08 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. Posted date and public Pin URL remain blank until publication is observed.
+Existing Pin URL and posted date preserved. Current board was saved and checked after reload on 2026-11-12.
 
 Current platform evidence: [board and scheduling record](../../board-schedule-plan-2026-10-27.json). All artwork, prompt and review.json files remain unchanged. review.json is the original 26 October creative-review snapshot; current publication/schedule state is in metadata.json.
-
-Owner-only schedule preview: https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016167335013692352/
-
-Saved after reload: title, description, destination, board, date and time. Alt text, manual AI/person controls and Ad-only were checked before submission only and are unavailable in the saved scheduled-Pin UI. Their saved state is not claimed verified.

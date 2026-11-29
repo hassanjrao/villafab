@@ -41,7 +41,7 @@ Bright white kitchen with gray island, black stools, stainless appliances, marbl
 
 Full generation prompt: [prompt.txt](prompt.txt). Asset review: [review.json](review.json). Exact structured fields: [metadata.json](metadata.json). The prompt and visual review retain the original 26 October preparation history. review.json is a historical creative-review snapshot; current publication state is in metadata.json and the 27 October batch record.
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Saved board: [Group Vacation Home & Family Reunion Ideas](https://www.pinterest.com/VillaFabulosa/group-vacation-home-family-reunion-ideas/).
 

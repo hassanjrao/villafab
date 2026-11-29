@@ -34,10 +34,10 @@ Aerial view of the actual white estate, courtyard, pool, outdoor spaces and surr
 
 Full generation prompt: [prompt.txt](prompt.txt). Asset review: [review.json](review.json). Exact structured fields: [metadata.json](metadata.json).
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Planned board: [Temecula Wine Country Vacation Rental](https://www.pinterest.com/VillaFabulosa/temecula-wine-country-vacation-rental/).
 
-Planned calendar slot: **2026-11-16T20:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-16T15:00:00.000Z. Original slot 2026-11-12T20:00:00+05:00. Shifted +3 days on 2026-11-03 and +1 day on 2026-11-08 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. This is a plan only; no native schedule, posted date or public URL exists for this Pin. Refill the rolling queue when capacity opens.
+Planned calendar slot: **2026-11-17T20:00:00+05:00 (Asia/Karachi)**; UTC: 2026-11-17T15:00:00.000Z. Original slot 2026-11-12T20:00:00+05:00. Shifted +3 days on 2026-11-03, +1 day on 2026-11-08 and +1 day on 2026-11-12 with the whole unsubmitted backlog, because its earliest slots had passed before native capacity reopened; daily groupings unchanged. This is a plan only; no native schedule, posted date or public URL exists for this Pin. Refill the rolling queue when capacity opens.
 
 Current platform evidence: [board and scheduling record](../../board-schedule-plan-2026-10-27.json). All artwork, prompt and review.json files remain unchanged. review.json is the original 26 October creative-review snapshot; current publication/schedule state is in metadata.json.

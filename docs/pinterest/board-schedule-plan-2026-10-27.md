@@ -1,86 +1,77 @@
 # Pinterest board and schedule plan
 
-## Verified current checkpoint — 8 November 2026, Asia/Karachi
+## Verified current checkpoint — 13 November 2026, Asia/Karachi
 
-**35 public Pins · 10 verified future Pins · 30 prepared/planned Pins · 75 total.** There have been **32 historical scheduling submissions**: twenty-two have published (014/064 on 28 October, 051–038 on 28–31 October and 057–053 on 4–7 November) and ten remain in the future queue. These counts are a dated snapshot; reconcile live state after any scheduled slot passes.
+**48 public Pins · 10 verified future Pins · 17 prepared/planned Pins · 75 total.** There have been **45 historical scheduling submissions**: thirty-five have published (014/064 on 28 October, 051–038 on 28–31 October, 057–053 on 4–7 November, 067–072 on 8–11 November and 056, 024, 061 on 12–13 November) and ten remain in the future queue. These counts are a dated snapshot; reconcile live state after any scheduled slot passes.
 
-On 8 November the native queue read **0 future Pins**. All ten Pins queued at the 3 November checkpoint were found once each on the public profile. Each public URL was fully reloaded and its Edit Pin readback (closed with Cancel, nothing saved) matched the exact title, full caption with hashtags, UTM, board, alt text, manual AI Off and Ad-only Off. Each public graphic was visually compared with its prepared PNG. No AI badge was observed. Posted dates are the native scheduled dates; Pinterest does not expose the exact publication timestamp, and these Pins were first observed public on 8 November.
+On 13 November (about 19:16) the native queue read **7 future Pins** (035, 022, 037, 026, 060, 063, 029) and no unknown entries. The three Pins whose slots had passed (056, 024, 061) were each found once on the public profile. Each public URL was fully reloaded and its Edit Pin readback (closed with Cancel, nothing saved) matched the exact title, full caption with hashtags, UTM, board, alt text, manual AI Off and Ad-only Off. Each public graphic was visually compared with its prepared PNG. No AI badge was observed. Posted dates are the native scheduled dates; Pinterest does not expose the exact publication timestamp, and these Pins were first observed public on 13 November.
 
 | Newly reconciled public Pin | Posted date (scheduled slot) | Board |
 | --- | --- | ---: |
-| [057](https://www.pinterest.com/pin/743868063501445254/) | 2026-11-04 | 5 |
-| [039](https://www.pinterest.com/pin/743868063501448176/) | 2026-11-04 | 2 |
-| [075](https://www.pinterest.com/pin/743868063501451900/) | 2026-11-04 | 1 |
-| [045](https://www.pinterest.com/pin/743868063501463898/) | 2026-11-05 | 4 |
-| [041](https://www.pinterest.com/pin/743868063501466435/) | 2026-11-05 | 5 |
-| [030](https://www.pinterest.com/pin/743868063501470492/) | 2026-11-05 | 3 |
-| [048](https://www.pinterest.com/pin/743868063501481231/) | 2026-11-06 | 4 |
-| [070](https://www.pinterest.com/pin/743868063501483706/) | 2026-11-06 | 2 |
-| [059](https://www.pinterest.com/pin/743868063501488352/) | 2026-11-06 | 3 |
-| [053](https://www.pinterest.com/pin/743868063501500404/) | 2026-11-07 | 2 |
+| [056](https://www.pinterest.com/pin/743868063501598176/) | 2026-11-12 | 4 |
+| [024](https://www.pinterest.com/pin/743868063501609177/) | 2026-11-13 | 1 |
+| [061](https://www.pinterest.com/pin/743868063501611550/) | 2026-11-13 | 4 |
 
 | Public board | Public Pins | Future Pins | Planned backlog | Full-campaign target |
 | --- | ---: | ---: | ---: | ---: |
-| [1 — Villa Fabulosa \| Luxury Estate & Resort Amenities](https://www.pinterest.com/VillaFabulosa/villa-fabulosa-luxury-estate-resort-amenities/) | 6 | 2 | 7 | 15 |
-| [2 — Temecula Wine Country Vacation Rental](https://www.pinterest.com/VillaFabulosa/temecula-wine-country-vacation-rental/) | 8 | 1 | 6 | 15 |
-| [3 — Group Vacation Home & Family Reunion Ideas](https://www.pinterest.com/VillaFabulosa/group-vacation-home-family-reunion-ideas/) | 8 | 2 | 5 | 15 |
-| [4 — Resort-Style Pool & Outdoor Living](https://www.pinterest.com/VillaFabulosa/resort-style-pool-outdoor-living/) | 7 | 2 | 6 | 15 |
-| [5 — Corporate Retreats & Private Getaways](https://www.pinterest.com/VillaFabulosa/corporate-retreats-private-getaways/) | 6 | 3 | 6 | 15 |
+| [1 — Villa Fabulosa \| Luxury Estate & Resort Amenities](https://www.pinterest.com/VillaFabulosa/villa-fabulosa-luxury-estate-resort-amenities/) | 9 | 2 | 4 | 15 |
+| [2 — Temecula Wine Country Vacation Rental](https://www.pinterest.com/VillaFabulosa/temecula-wine-country-vacation-rental/) | 9 | 3 | 3 | 15 |
+| [3 — Group Vacation Home & Family Reunion Ideas](https://www.pinterest.com/VillaFabulosa/group-vacation-home-family-reunion-ideas/) | 10 | 2 | 3 | 15 |
+| [4 — Resort-Style Pool & Outdoor Living](https://www.pinterest.com/VillaFabulosa/resort-style-pool-outdoor-living/) | 11 | 1 | 3 | 15 |
+| [5 — Corporate Retreats & Private Getaways](https://www.pinterest.com/VillaFabulosa/corporate-retreats-private-getaways/) | 9 | 2 | 4 | 15 |
 
 ### Backlog rebases
 
 Overdue Pins are never published immediately. Instead the whole unsubmitted backlog is shifted by whole days, keeping every validated daily grouping and the original order:
 
 - **3 November, +3 days:** the 50 then-unsubmitted entries (057 first) moved because the slots for 057–048 had passed.
-- **8 November, +1 day:** the 40 then-unsubmitted entries moved because the slots for 067, 073 and 040 had passed. 053 had already published from the 7 November group, so 067 and 073 keep a day of their own (8 November). The last entry, 025, now falls on **21 November 15:00**.
+- **8 November, +1 day:** the 40 then-unsubmitted entries moved because the slots for 067, 073 and 040 had passed. 053 had already published from the 7 November group, so 067 and 073 kept a day of their own (8 November).
+- **12 November, +1 day:** the 30 then-unsubmitted entries moved because the slots for 056 (11 November 20:00), 024 and 061 had passed. 023 and 072 had already published from the 11 November group, so 056 kept a day of its own (12 November 20:00). The last entry, 025, falls on **22 November 15:00**.
+- **13 November: no rebase.** The next unsubmitted entry, 047 (16 November 10:00), was still in the future, so the three freed slots were refilled at their planned instants.
 
-Original instants remain in the JSON as `original_planned_publication_local/utc`; `schedule_policy.rebase_history` records both changes.
+Original instants remain in the JSON as `original_planned_publication_local/utc`; `schedule_policy.rebase_history` records all three changes.
 
 ### Saved native future queue
 
-The linked URLs below are **owner-only scheduled previews**, not public Pin URLs. Browser timezone was verified **Asia/Karachi**. The final read-only queue readback found exactly these ten items and no unknown entries.
+The linked URLs below are **owner-only scheduled previews**, not public Pin URLs. Browser timezone was verified **Asia/Karachi**. The final read-only queue readback found exactly these ten items and no unknown entries. 047, 058 and 044 were saved on 13 November; the other seven on 12 November.
 
 | ID / saved preview | Asia/Karachi (UTC+05:00) | UTC | Board | Original plan |
 | --- | --- | --- | ---: | --- |
-| [067](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016166349152001856/) | 8 Nov 2026 15:00 | 8 Nov 2026 10:00 | 4 | 2026-11-04 15:00 |
-| [073](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016167335013692352/) | 8 Nov 2026 20:00 | 8 Nov 2026 15:00 | 5 | 2026-11-04 20:00 |
-| [040](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016168326682230272/) | 9 Nov 2026 10:00 | 9 Nov 2026 05:00 | 1 | 2026-11-05 10:00 |
-| [050](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016169484209558016/) | 9 Nov 2026 15:00 | 9 Nov 2026 10:00 | 5 | 2026-11-05 15:00 |
-| [019](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016170566943280640/) | 9 Nov 2026 20:00 | 9 Nov 2026 15:00 | 4 | 2026-11-05 20:00 |
-| [031](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016171542170624128/) | 10 Nov 2026 10:00 | 10 Nov 2026 05:00 | 2 | 2026-11-06 10:00 |
-| [017](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016172564975488512/) | 10 Nov 2026 15:00 | 10 Nov 2026 10:00 | 3 | 2026-11-06 15:00 |
-| [055](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016173637810873088/) | 10 Nov 2026 20:00 | 10 Nov 2026 15:00 | 1 | 2026-11-06 20:00 |
-| [023](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016174714976075392/) | 11 Nov 2026 10:00 | 11 Nov 2026 05:00 | 3 | 2026-11-07 10:00 |
-| [072](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4016175753686465600/) | 11 Nov 2026 15:00 | 11 Nov 2026 10:00 | 5 | 2026-11-07 15:00 |
+| [035](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028552364483829312/) | 13 Nov 2026 20:00 | 13 Nov 2026 15:00 | 5 | 2026-11-08 20:00 |
+| [022](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028553744542723264/) | 14 Nov 2026 10:00 | 14 Nov 2026 05:00 | 2 | 2026-11-09 10:00 |
+| [037](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028557839459392128/) | 14 Nov 2026 15:00 | 14 Nov 2026 10:00 | 3 | 2026-11-09 15:00 |
+| [026](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028558984101536064/) | 14 Nov 2026 20:00 | 14 Nov 2026 15:00 | 1 | 2026-11-09 20:00 |
+| [060](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028560531932732096/) | 15 Nov 2026 10:00 | 15 Nov 2026 05:00 | 3 | 2026-11-10 10:00 |
+| [063](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028561694293008704/) | 15 Nov 2026 15:00 | 15 Nov 2026 10:00 | 2 | 2026-11-10 15:00 |
+| [029](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4028562813703112192/) | 15 Nov 2026 20:00 | 15 Nov 2026 15:00 | 1 | 2026-11-10 20:00 |
+| [047](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4031480171714310336/) | 16 Nov 2026 10:00 | 16 Nov 2026 05:00 | 2 | 2026-11-11 10:00 |
+| [058](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4031481230256189760/) | 16 Nov 2026 15:00 | 16 Nov 2026 10:00 | 5 | 2026-11-11 15:00 |
+| [044](https://www.pinterest.com/VillaFabulosa/scheduled-pin/4031482241150863616/) | 16 Nov 2026 20:00 | 16 Nov 2026 15:00 | 4 | 2026-11-11 20:00 |
 
-Saved queue/preview readback verified each title, complete caption, UTM, board and scheduled date/time/timezone. Alt text, manual AI Off, no generated person and Ad-only Off were checked **before submission only**, because these controls are unavailable in the saved scheduled UI; check them again after publication. Original PNGs were uploaded; no image edits or replacements were made.
+Saved queue/preview readback verified each title, complete caption, UTM, board and scheduled date/time/timezone. Alt text, manual AI Off, no generated person and Ad-only Off were checked **before submission only**, because these controls are unavailable in the saved scheduled UI; check them again after publication. Original PNGs were uploaded; no image edits or replacements were made. No builder stall occurred on 13 November.
 
-### Current calendar (from 8 November)
+### Current calendar (from 13 November)
 
 | Date | Rebased from | 10:00 | 15:00 | 20:00 |
 | --- | --- | --- | --- | --- |
-| 2026-11-08 | 2026-11-07 | — | **Scheduled** Pin 067 / board 4 | **Scheduled** Pin 073 / board 5 |
-| 2026-11-09 | 2026-11-05 > 2026-11-08 | **Scheduled** Pin 040 / board 1 | **Scheduled** Pin 050 / board 5 | **Scheduled** Pin 019 / board 4 |
-| 2026-11-10 | 2026-11-06 > 2026-11-09 | **Scheduled** Pin 031 / board 2 | **Scheduled** Pin 017 / board 3 | **Scheduled** Pin 055 / board 1 |
-| 2026-11-11 | 2026-11-07 > 2026-11-10 | **Scheduled** Pin 023 / board 3 | **Scheduled** Pin 072 / board 5 | Pin 056 / board 4 |
-| 2026-11-12 | 2026-11-08 > 2026-11-11 | Pin 024 / board 1 | Pin 061 / board 4 | Pin 035 / board 5 |
-| 2026-11-13 | 2026-11-09 > 2026-11-12 | Pin 022 / board 2 | Pin 037 / board 3 | Pin 026 / board 1 |
-| 2026-11-14 | 2026-11-10 > 2026-11-13 | Pin 060 / board 3 | Pin 063 / board 2 | Pin 029 / board 1 |
-| 2026-11-15 | 2026-11-11 > 2026-11-14 | Pin 047 / board 2 | Pin 058 / board 5 | Pin 044 / board 4 |
-| 2026-11-16 | 2026-11-12 > 2026-11-15 | Pin 074 / board 3 | Pin 016 / board 4 | Pin 033 / board 2 |
-| 2026-11-17 | 2026-11-13 > 2026-11-16 | Pin 021 / board 5 | Pin 062 / board 3 | Pin 071 / board 1 |
-| 2026-11-18 | 2026-11-14 > 2026-11-17 | Pin 028 / board 5 | Pin 065 / board 2 | Pin 015 / board 1 |
-| 2026-11-19 | 2026-11-15 > 2026-11-18 | Pin 042 / board 5 | Pin 027 / board 4 | Pin 020 / board 1 |
-| 2026-11-20 | 2026-11-16 > 2026-11-19 | Pin 046 / board 3 | Pin 032 / board 5 | Pin 018 / board 2 |
-| 2026-11-21 | 2026-11-17 > 2026-11-20 | Pin 054 / board 1 | Pin 025 / board 4 | — |
+| 2026-11-13 | 2026-11-08 > 2026-11-11 > 2026-11-12 | **Published** Pin 024 / board 1 | **Published** Pin 061 / board 4 | **Scheduled** Pin 035 / board 5 |
+| 2026-11-14 | 2026-11-09 > 2026-11-12 > 2026-11-13 | **Scheduled** Pin 022 / board 2 | **Scheduled** Pin 037 / board 3 | **Scheduled** Pin 026 / board 1 |
+| 2026-11-15 | 2026-11-10 > 2026-11-13 > 2026-11-14 | **Scheduled** Pin 060 / board 3 | **Scheduled** Pin 063 / board 2 | **Scheduled** Pin 029 / board 1 |
+| 2026-11-16 | 2026-11-11 > 2026-11-14 > 2026-11-15 | **Scheduled** Pin 047 / board 2 | **Scheduled** Pin 058 / board 5 | **Scheduled** Pin 044 / board 4 |
+| 2026-11-17 | 2026-11-12 > 2026-11-15 > 2026-11-16 | Pin 074 / board 3 | Pin 016 / board 4 | Pin 033 / board 2 |
+| 2026-11-18 | 2026-11-13 > 2026-11-16 > 2026-11-17 | Pin 021 / board 5 | Pin 062 / board 3 | Pin 071 / board 1 |
+| 2026-11-19 | 2026-11-14 > 2026-11-17 > 2026-11-18 | Pin 028 / board 5 | Pin 065 / board 2 | Pin 015 / board 1 |
+| 2026-11-20 | 2026-11-15 > 2026-11-18 > 2026-11-19 | Pin 042 / board 5 | Pin 027 / board 4 | Pin 020 / board 1 |
+| 2026-11-21 | 2026-11-16 > 2026-11-19 > 2026-11-20 | Pin 046 / board 3 | Pin 032 / board 5 | Pin 018 / board 2 |
+| 2026-11-22 | 2026-11-17 > 2026-11-20 > 2026-11-21 | Pin 054 / board 1 | Pin 025 / board 4 | — |
 
 ### Exact continuation point
 
-The next unsubmitted entry is **056 — 11 Nov 2026 20:00 Asia/Karachi / 11 Nov 2026 15:00 UTC, board 4**. The earliest expected queue opening follows **067's 8 Nov 2026 15:00 Asia/Karachi / 8 Nov 2026 10:00 UTC** slot. Reconcile its actual public URL and saved fields, confirm free native capacity and then choose a bounded active batch. Do not upload 056 while ten Pins remain future. Pinterest's [native limits](https://help.pinterest.com/en/business/article/schedule-pins) are ten future Pins and a 30-day horizon. The remaining 30 entries are local plans; **no background refill service is installed**.
+The next unsubmitted entry is **074 — 17 Nov 2026 10:00 Asia/Karachi / 17 Nov 2026 05:00 UTC, board 3**. The earliest expected queue opening follows **035's 13 Nov 2026 20:00 Asia/Karachi / 13 Nov 2026 15:00 UTC** slot. Reconcile its actual public URL and saved fields, confirm free native capacity and then choose a bounded active batch. Do not upload 074 while ten Pins remain future. Pinterest's [native limits](https://help.pinterest.com/en/business/article/schedule-pins) are ten future Pins and a 30-day horizon. The remaining 17 entries are local plans; **no background refill service is installed**.
 
 The dedicated driver was cleanly closed and `schedule_policy.active_scheduling_ids` is **[]**. Read [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md) for exact restart and sequential commands, duplicate guards, setting a bounded refill and preserving unrelated dirty files. Do not rerun a one-time planner, rebase or old receipt finalizer.
 
-The authoritative [8 November checkpoint](setup-2026-11-08.json), [public batch](batch-2026-11-08.json) and [JSON plan](board-schedule-plan-2026-10-27.json) record the live operations and verification scope. Earlier checkpoints ([3 November](setup-2026-11-03.json), [28 October](setup-2026-10-28.json)) and their batches are retained. The original allocation and calendar below are preserved as a **historical planning snapshot**: their `Prepared`, `planned`, pre-operation board statements and pre-rebase dates describe the original plan, not current saved platform state.
+The authoritative [13 November checkpoint](setup-2026-11-13.json), [public batch](batch-2026-11-13.json) and [JSON plan](board-schedule-plan-2026-10-27.json) record the live operations and verification scope. Earlier checkpoints ([12 November](setup-2026-11-12.json), [8 November](setup-2026-11-08.json), [3 November](setup-2026-11-03.json), [28 October](setup-2026-10-28.json)) and their batches are retained. The original allocation and calendar below are preserved as a **historical planning snapshot**: their `Prepared`, `planned`, pre-operation board statements and pre-rebase dates describe the original plan, not current saved platform state.
 
 ## Original 27 October plan — historical snapshot
 

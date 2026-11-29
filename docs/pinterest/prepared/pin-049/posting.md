@@ -40,7 +40,7 @@ Bedroom with a white bed, navy cover, gray blinds, blue abstract artwork and woo
 
 Original prompt: [prompt.txt](prompt.txt). Historical creative review: [review.json](review.json). Current structured state: [metadata.json](metadata.json). Publication evidence: [3 November batch](../../batch-2026-11-03.json). The original scheduled submission is retained as history in metadata.json and the calendar record.
 
-## Current board and calendar - 8 November 2026
+## Current board and calendar - 13 November 2026
 
 Saved board: [Villa Fabulosa | Luxury Estate & Resort Amenities](https://www.pinterest.com/VillaFabulosa/villa-fabulosa-luxury-estate-resort-amenities/).
 
