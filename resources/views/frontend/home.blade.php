@@ -1,6 +1,6 @@
 @extends('layouts.frontend')
 
-@section('title', 'Villa Fabulosa')
+@section('title', 'Villa Fabulosa | Temecula Wine Country Vacation Rental, Sleeps 24')
 
 @section('head_extra')
     {{-- The hero photo is the LCP element; preloading it removes the round trip

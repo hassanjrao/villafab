@@ -3,8 +3,11 @@
     // @section('description'), @section('og_image') or @section('robots').
     $seo = \App\Support\Seo::current();
 
-    $seoTitle       = trim($__env->yieldContent('title', $seo['title']));
-    $seoDescription = trim($__env->yieldContent('description', $seo['description']));
+    // Short-form @section('title', '...') values arrive already HTML-escaped,
+    // and {{ }} below escapes again, which printed "Bird&#039;s Eye" in the
+    // title. Decode once here so every value is escaped exactly once.
+    $seoTitle       = html_entity_decode(trim($__env->yieldContent('title', $seo['title'])), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+    $seoDescription = html_entity_decode(trim($__env->yieldContent('description', $seo['description'])), ENT_QUOTES | ENT_HTML5, 'UTF-8');
     $seoRobots      = trim($__env->yieldContent('robots', $seo['robots']));
     $seoImage       = \App\Support\Seo::absolute(trim($__env->yieldContent('og_image', $seo['image'])));
     $seoCanonical   = \App\Support\Seo::canonical();

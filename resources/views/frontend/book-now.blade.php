@@ -1,5 +1,6 @@
 @extends('layouts.frontend')
 
+@section('title', 'Book Villa Fabulosa — Check Dates & Rates in Temecula')
 @section('page-name', 'Book Now')
 
 @section('head_extra')
