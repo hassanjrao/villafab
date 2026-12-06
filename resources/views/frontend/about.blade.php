@@ -50,9 +50,9 @@
                             <h2 class="site_section_title">The Space</h2>
                             <hr>
                             <ul class="site_content_list pl-4">
-                                <li>Perched on a breathtaking hillside, this architectural masterpiece boasts panoramic views of hot air balloons and Temecula wine country, where over 45 nearby wineries await your exploration.</li>
+                                <li>Perched on a breathtaking hillside, this architectural masterpiece boasts panoramic views of hot air balloons and Temecula wine country, where over 55 nearby wineries await your exploration.</li>
                                 <li>The moment you step inside, you'll be greeted by an elegant interior adorned with tasteful furnishings and contemporary decor. Every detail has been carefully curated to provide the ultimate luxury experience.</li>
-                                <li>With 7 bedrooms and 5.5 bathrooms, this sprawling retreat ensures ample space and privacy for up to 20 guests. It even includes a tastefully designed bridal suite to get ready for her special day.</li>
+                                <li>With 7 bedrooms and 5.5 bathrooms, this sprawling retreat ensures ample space and privacy for up to 24 guests. It even includes a tastefully designed bridal suite to get ready for her special day.</li>
                                 <li>Prepare to be captivated by the stunning and very private pool area, featuring two Baja shelfs, inviting you to relax and bask in the sun. Our expansive pergola with seating for 20 guests will be the perfect place to gather together and enjoy spectacular sunsets.</li>
                                 <li>Our large game room promises endless fun, with multiple full-size video arcades, ice hockey, foosball, shuffleboard, and a poker table to entertain guests of all ages.</li>
                                 <li>For sports enthusiasts and recreation lovers, our property boasts an array of entertainment options to satisfy all desires. Challenge your skills on the professional 18-hole miniature golf course, engage in friendly matches on the pickleball and basketball courts, test your putting prowess on the green, enjoy the art of bocce on our dedicated court, or spend hours of fun playing pool on our professional 8' pool table.</li>

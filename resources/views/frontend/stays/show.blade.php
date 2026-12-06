@@ -102,6 +102,7 @@
                 <dd>{{ $faq['a'] }}</dd>
             @endforeach
         </dl>
+        <p class="mt-3">More answers about minimum stays, payment and events are on our <a href="{{ route('faq') }}">FAQ page</a>.</p>
         <p class="mt-4"><a href="{{ route('book-now') }}" class="btn btn-outline-primary">See availability and prices</a></p>
     </div>
 </section>

@@ -24,7 +24,7 @@ class SitemapController extends Controller
         'core' => [
             'priority'   => '0.9',
             'changefreq' => 'monthly',
-            'routes'     => ['about', 'events', 'gallery', 'villa-fabulosa', 'short-term-rental', 'corporate-retreats'],
+            'routes'     => ['about', 'faq', 'events', 'gallery', 'villa-fabulosa', 'short-term-rental', 'corporate-retreats'],
         ],
         'secondary' => [
             'priority'   => '0.7',

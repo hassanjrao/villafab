@@ -15,6 +15,7 @@
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/wineries') }}">Wineries</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/temecula') }}">Temecula</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/your-hosts') }}">Your Hosts</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/faq') }}">FAQ</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/book-now') }}">Book Now</a></li>
         </ul>
         <ul class="site_footer_nav nav justify-content-center smooth-scroll mb-4">
