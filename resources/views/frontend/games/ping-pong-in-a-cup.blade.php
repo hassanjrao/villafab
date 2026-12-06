@@ -23,18 +23,7 @@
                     <h2>Ping Pong in a Cup</h2>
                 </div>
             </div>
-            <div class="site_videos_row row justify-content-center">
-                <div class="col-lg-8 mb-4">
-                    <div class="site_video_box">
-                        <div class="card">
-                            <video width="100%" height="auto" controls
-                                poster="{{ asset('frontend/imgs/team-bonding/villa-fabulosa-ping-pong-in-a-cup.webp') }}">
-                                <source src="{{ asset('frontend/video/5-Ping-Pong-in-a-Cup.mp4') }}" type="video/mp4">
-                            </video>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            @include('frontend.games.partials.game', ['slug' => 'ping-pong-in-a-cup'])
         </div>
     </section>
 

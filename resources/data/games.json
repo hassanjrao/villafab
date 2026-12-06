@@ -1,0 +1,122 @@
+{
+  "balloon-race": {
+    "name": "Balloon Race",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-balloon-race-photo.webp",
+    "alt": "Two players carry a purple balloon pressed between their bodies, without using their hands, on the lawn at Villa Fabulosa",
+    "intro": "Balloon Race is a race for pairs. Each pair carries a balloon across the lawn squeezed between their bodies, with no hands allowed, while teammates cheer them on from the start line.",
+    "how": [
+      "The group is split into teams, and each team into pairs.",
+      "Each pair holds a balloon between them, chest to back or side to side, without touching it with their hands.",
+      "Pairs make their way through the course of cups and buckets together."
+    ],
+    "builds": "It rewards pairs who talk to each other and move at the same pace, and it is one of the funniest games to watch."
+  },
+  "butt-balloon": {
+    "name": "Butt Balloon",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-butt-balloon-photo.webp",
+    "alt": "A player runs to a purple balloon on the sports field at Villa Fabulosa while others sit on balloons to pop them",
+    "intro": "Butt Balloon is a fast, loud race played on the sports field. Players run out to their balloons and have to pop them by sitting on them, which is harder than it sounds.",
+    "how": [
+      "Balloons are placed out on the field for each team.",
+      "Players race out, grab or reach their balloon, and pop it by sitting on it.",
+      "Expect plenty of bounces, slips and laughter before the balloons give in."
+    ],
+    "builds": "It is a quick energy boost that gets everyone laughing, and a good game to open or close a session."
+  },
+  "legs-tied": {
+    "name": "Legs Tied",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-legs-tied-photo.webp",
+    "alt": "A row of players with their legs tied to their neighbours walk together across the lawn at Villa Fabulosa",
+    "intro": "In Legs Tied, a whole team stands shoulder to shoulder with each player's legs tied to the person beside them, then tries to walk across the lawn as a single unit.",
+    "how": [
+      "Team members line up side by side and tie their legs to their neighbours'.",
+      "The team walks together from the start line to the finish marked on the grass.",
+      "Keeping in step is the whole challenge, so teams soon learn to call out each step together."
+    ],
+    "builds": "It only works when the team agrees a rhythm and someone calls the steps, so it brings out communication and leadership."
+  },
+  "mine-fields": {
+    "name": "Mine Fields",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-mine-fields-photo.webp",
+    "alt": "Blindfolded players step through a field of upturned red cups on the lawn at Villa Fabulosa, guided by teammates",
+    "intro": "Mine Fields is a trust game. Blindfolded players walk through a lawn scattered with upturned cups, the mines, guided only by their teammates' voices.",
+    "how": [
+      "Cups are spread across the lawn to form the minefield.",
+      "One player on each team is blindfolded while teammates stand at the edge.",
+      "Teammates call out directions to steer the blindfolded player across without touching a cup."
+    ],
+    "builds": "It builds trust and clear, calm instructions, and shows quickly who gives directions well under pressure."
+  },
+  "pass-the-ball": {
+    "name": "Pass the Ball",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-pass-the-ball-photo.webp",
+    "alt": "Players lean over long rows of red cups on the lawn at Villa Fabulosa, moving a ball along the line",
+    "intro": "Pass the Ball is a game of patience and control. Teams move a ping-pong ball along a long row of cups laid out on the lawn, from one end of the line to the other.",
+    "how": [
+      "Each team gets its own long row of cups on the grass.",
+      "Players kneel or lie beside the row and move the ball from cup to cup down the line.",
+      "Moving the ball without knocking the cups over is harder than it looks."
+    ],
+    "builds": "It calls for steady hands, careful hand-offs and a team that keeps its focus when the ball goes astray."
+  },
+  "pass-the-block": {
+    "name": "Pass the Block",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-pass-the-block-photo.webp",
+    "alt": "Players hold hands as they cross the patio at Villa Fabulosa stepping on small wooden blocks",
+    "intro": "In Pass the Block, the team has to cross the patio while standing only on small wooden blocks, holding on to one another so nobody steps off.",
+    "how": [
+      "Small wooden blocks are set out across the patio.",
+      "Team members hold hands and step from block to block.",
+      "Spare blocks are passed along so the team can keep moving forward together."
+    ],
+    "builds": "It is about planning moves together and supporting each other, physically and literally, so the whole team gets across."
+  },
+  "ping-pong-in-a-cup": {
+    "name": "Ping Pong in a Cup",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-ping-pong-in-a-cup-photo.webp",
+    "alt": "Players bounce ping-pong balls off the table tennis table on the patio at Villa Fabulosa while teammates catch them in cups",
+    "intro": "Ping Pong in a Cup is played around the outdoor table tennis table. Players bounce ping-pong balls off the table while teammates try to catch them in cups.",
+    "how": [
+      "Teams gather on either side of the table tennis table.",
+      "One player bounces a ball off the table; a teammate tries to catch it in a cup.",
+      "Teammates spread around the table to catch as many bounces as they can."
+    ],
+    "builds": "It is fast and noisy, and it rewards quick reactions and timing between the thrower and the catcher."
+  },
+  "rope-escape": {
+    "name": "Untangle (Rope Escape)",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-rope-escape-photo.webp",
+    "alt": "Two players with their wrists joined by interlinked yellow ropes try to separate on the lawn at Villa Fabulosa",
+    "intro": "Untangle, also called Rope Escape, is a puzzle for pairs. Each player has a rope tied between their wrists, and the two ropes are looped through each other, so the pair starts out linked together.",
+    "how": [
+      "Each player wears a rope tied from one wrist to the other.",
+      "The two ropes are interlinked so the partners are joined.",
+      "The pair has to work out how to separate without untying the knots or slipping out of the loops."
+    ],
+    "builds": "It is a problem-solving game: pairs have to slow down, think it through together and test ideas, often in some very odd positions."
+  },
+  "stuck-on-paper": {
+    "name": "Stuck on Paper",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-stuck-on-paper-photo.webp",
+    "alt": "Two players stand back to back holding a sheet of paper between them without using their hands at Villa Fabulosa",
+    "intro": "In Stuck on Paper, partners hold a sheet of paper between their bodies, such as back to back, and have to keep it from falling without using their hands.",
+    "how": [
+      "Players pair up and press a sheet of paper between them.",
+      "Hands stay off the paper while the pair moves through the challenge.",
+      "The sheet only stays up if both partners keep the pressure even."
+    ],
+    "builds": "It needs partners to stay in contact and move as one, so it sharpens coordination and constant communication."
+  },
+  "the-nuts-stacker": {
+    "name": "Nuts Stacker",
+    "photo": "frontend/imgs/team-bonding/villa-fabulosa-the-nuts-stacker-photo.webp",
+    "alt": "Players use thin sticks to stack metal nuts into towers on a wooden table at Villa Fabulosa",
+    "intro": "Nuts Stacker is the precision game of the set. Around a wooden table, players use a thin stick to build towers of metal nuts as high as they can.",
+    "how": [
+      "Each team gets a pile of metal nuts and a thin stick.",
+      "Players use only the stick to lift nuts and stack them into a tower.",
+      "Towers wobble quickly, so a calm hand matters more than speed."
+    ],
+    "builds": "It rewards steady hands and patience, and gives quieter team members a chance to shine."
+  }
+}
