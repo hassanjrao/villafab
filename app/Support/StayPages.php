@@ -63,6 +63,7 @@ class StayPages
         $keywords  = self::json("$dir/keywords-a.json") + self::json("$dir/keywords-b.json");
         $locations = self::json("$dir/locations.json");
         $amenities = self::json("$dir/amenities.json");
+        $nearby    = self::json("$dir/nearby.json");
 
         $pages = [];
         $index = 0;
@@ -81,6 +82,7 @@ class StayPages
                 $intro = $intros[$kwSlug];
 
                 $slug = self::slug($kwSlug, $locSlug, $loc['mode']);
+                $i    = $index;
                 $day  = self::releaseDay($index++);
                 $pages[$slug] = [
                     'slug'          => $slug,
@@ -107,6 +109,8 @@ class StayPages
                     'amenities'     => array_map(function ($a) use ($amenities) {
                         return $amenities[$a] + ['key' => $a];
                     }, self::amenityKeys($kw['amenities'], $locSlug)),
+                    'nearby'        => self::nearby($nearby, $locSlug, $i),
+                    'gallery'       => self::gallery($kw['amenities'], $i),
                     'faqs'          => [
                         $kw['faq'],
                         $loc['faq'],
@@ -208,6 +212,79 @@ class StayPages
         $cut = mb_substr($first, 0, 157);
 
         return rtrim(mb_substr($cut, 0, mb_strrpos($cut, ' ')), ' ,;:') . '…';
+    }
+
+    /** Three nearby wineries (rotated per page) and one local highlight. */
+    private static function nearby(array $data, string $locSlug, int $i): array
+    {
+        $w = $data['wineries'];
+        $n = count($w);
+        $picks = [];
+        foreach ([0, 1, 2] as $k) {
+            [$name, $miles, $mins] = $w[(3 * $i + $k) % $n];
+            $picks[] = "$name (about $miles, a $mins-minute drive)";
+        }
+
+        return [
+            'heading' => $data['headings'][$locSlug],
+            'lead'    => $data['leads'][$locSlug],
+            'closest' => 'Among those closest to the estate are ' . $picks[0] . ', ' . $picks[1] . ' and ' . $picks[2] . '.',
+            'extra'   => $data['extras'][$i % count($data['extras'])],
+        ];
+    }
+
+    /** Photo library for the stay-page galleries (files in public/frontend/imgs). */
+    private const PHOTOS = [
+        'aerial'   => ['villa-fabulosa-aerial-view-04', 'villa-fabulosa-aerial-view-106', 'villa-fabulosa-aerial-view-107', 'villa-fabulosa-aerial-view-108', 'villa-fabulosa-aerial-view-110', 'villa-fabulosa-aerial-view-111'],
+        'pool'     => ['villa-fabulosa-pool-13', 'villa-fabulosa-pool-30', 'villa-fabulosa-pool-31', 'villa-fabulosa-pool-33', 'villa-fabulosa-pool-34'],
+        'bedroom'  => ['villa-fabulosa-bedroom-69', 'villa-fabulosa-bedroom-70', 'villa-fabulosa-bedroom-73', 'villa-fabulosa-bedroom-74', 'villa-fabulosa-bedroom-80', 'villa-fabulosa-bedroom-81', 'villa-fabulosa-master-suite-89', 'villa-fabulosa-master-suite-90'],
+        'living'   => ['villa-fabulosa-living-room-05', 'villa-fabulosa-living-room-06', 'villa-fabulosa-living-room-07', 'villa-fabulosa-living-room-12', 'villa-fabulosa-living-room-56', 'villa-fabulosa-living-room-57'],
+        'dining'   => ['villa-fabulosa-dining-room-09', 'villa-fabulosa-dining-room-10', 'villa-fabulosa-dining-room-11', 'villa-fabulosa-dining-room-13', 'villa-fabulosa-kitchen-07', 'villa-fabulosa-kitchen-08'],
+        'game'     => ['villa-fabulosa-game-room-05', 'villa-fabulosa-game-room-13', 'villa-fabulosa-game-room-46', 'villa-fabulosa-game-room-47', 'villa-fabulosa-game-room-48'],
+        'golf'     => ['villa-fabulosa-mini-golf-207', 'villa-fabulosa-mini-golf-208', 'villa-fabulosa-mini-golf-207-2', 'villa-fabulosa-mini-golf-208-2'],
+        'sports'   => ['villa-fabulosa-sports-field-04', 'villa-fabulosa-sports-field-38', 'villa-fabulosa-sports-field-39', 'villa-fabulosa-sports-field-40'],
+        'bathroom' => ['villa-fabulosa-bathroom-55', 'villa-fabulosa-bathroom-71', 'villa-fabulosa-bathroom-76'],
+    ];
+
+    private const PHOTO_ALT = [
+        'aerial'   => 'Aerial view of the Villa Fabulosa estate in Temecula Wine Country',
+        'pool'     => 'The private pool at Villa Fabulosa',
+        'bedroom'  => 'A bedroom at Villa Fabulosa',
+        'living'   => 'The living room at Villa Fabulosa',
+        'dining'   => 'The dining room and kitchen at Villa Fabulosa',
+        'game'     => 'The game room at Villa Fabulosa',
+        'golf'     => 'The private miniature golf course at Villa Fabulosa',
+        'sports'   => 'The sports court at Villa Fabulosa',
+        'bathroom' => 'A bathroom at Villa Fabulosa',
+    ];
+
+    /** Which gallery category best shows each amenity. */
+    private const AMENITY_PHOTO = [
+        'pool' => 'pool', 'game-room' => 'game', 'mini-golf' => 'golf', 'sports' => 'sports',
+        'outdoor-kitchen' => 'dining', 'kitchen' => 'dining', 'bedrooms' => 'bedroom', 'bridal-suite' => 'bedroom',
+        'events' => 'aerial', 'wineries' => 'aerial', 'dining' => 'dining', 'team-bonding' => 'sports',
+    ];
+
+    /** Four photos: the keyword's main amenity, a bedroom, the living room and one more, rotated per page. */
+    private static function gallery(array $amenityKeys, int $i): array
+    {
+        $cats = [self::AMENITY_PHOTO[$amenityKeys[0]] ?? 'aerial', 'bedroom', 'living'];
+        foreach (['aerial', 'pool', 'dining', 'game', 'bathroom'] as $c) {
+            if (! in_array($c, $cats, true)) {
+                $cats[] = $c;
+                break;
+            }
+        }
+        $out = [];
+        foreach ($cats as $k => $c) {
+            $files = self::PHOTOS[$c];
+            $out[] = [
+                'src' => 'frontend/imgs/' . $files[($i + $k) % count($files)] . '.webp',
+                'alt' => self::PHOTO_ALT[$c],
+            ];
+        }
+
+        return $out;
     }
 
     /**

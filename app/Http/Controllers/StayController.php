@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Support\MinimumStaySummary;
 use App\Support\StayPages;
 
 /**
@@ -27,8 +28,9 @@ class StayController extends Controller
         abort_if($page === null, 404);
 
         return view('frontend.stays.show', [
-            'page'    => $page,
-            'related' => StayPages::related($page),
+            'page'        => $page,
+            'related'     => StayPages::related($page),
+            'minimumStay' => MinimumStaySummary::text(),
         ]);
     }
 }

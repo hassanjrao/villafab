@@ -15,6 +15,7 @@
     .stay_faq dt { font-weight: 700; margin-top: 1.25rem; }
     .stay_faq dd { margin-left: 0; }
     .stay_links a { display: inline-block; margin: .25rem .5rem; }
+    .stay_photo { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 </style>
 @endsection
 
@@ -84,12 +85,43 @@
 
 <section class="site_section_wrapper pb-5" style="height:auto">
     <div class="container stay_section">
+        <h2 class="mb-3">Where everyone sleeps</h2>
+        <p>The seven bedrooms are named after wines and split across two floors, with twelve beds between them, so groups of up to 24 can plan rooms by family or friend group before arriving.</p>
+        <ul>
+            <li><strong>Upstairs:</strong> Cabernet (king bed), Merlot (queen bed), and Pinot Noir and Zinfandel (two queen beds each).</li>
+            <li><strong>Downstairs:</strong> Champagne (two queen beds), Chardonnay (queen bed) and the Bridal Suite (queen bed).</li>
+            <li><strong>Game room:</strong> two queen sofa beds for extra sleepers.</li>
+        </ul>
+        <p>Every bedroom has a wall-mounted 4K smart TV with Netflix and commercial-free Hulu. Downstairs, the grand room has 20-foot ceilings and sofas for nine, and the handcrafted dining table seats 16, with four more at the kitchen island. See the <a href="{{ route('floorplan') }}">floor plan</a> and <a href="{{ route('the-rooms') }}">the rooms</a>.</p>
+    </div>
+</section>
+
+<section class="site_section_wrapper pb-5" style="height:auto">
+    <div class="container">
+        <h2 class="text-center mb-4">Photos of the estate</h2>
+        <div class="row">
+            @foreach ($page['gallery'] as $photo)
+                <div class="col-6 col-md-3 mb-3">
+                    <img src="{{ asset($photo['src']) }}" alt="{{ $photo['alt'] }}" class="img-fluid rounded stay_photo" width="600" height="400" loading="lazy" decoding="async">
+                </div>
+            @endforeach
+        </div>
+        <p class="text-center"><a href="{{ route('gallery') }}">See the full photo gallery</a></p>
+    </div>
+</section>
+
+<section class="site_section_wrapper pb-5" style="height:auto">
+    <div class="container stay_section">
         <h2 class="mb-3">{{ $page['location_block']['heading'] }}</h2>
         @foreach ($page['location_block']['body'] as $paragraph)
             <p>{{ $paragraph }}</p>
         @endforeach
         <h3 class="h5 mt-4">Getting here</h3>
         <p>{{ $page['location_block']['getting_here'] }} <a href="{{ route('maps') }}">Maps and directions</a>.</p>
+
+        <h3 class="h5 mt-4">{{ $page['nearby']['heading'] }}</h3>
+        <p>{{ $page['nearby']['lead'] }} {{ $page['nearby']['closest'] }} See all of them on our <a href="{{ route('wineries') }}">nearby wineries</a> page.</p>
+        <p>{{ $page['nearby']['extra'] }}</p>
     </div>
 </section>
 
@@ -101,6 +133,10 @@
                 <dt>{{ $faq['q'] }}</dt>
                 <dd>{{ $faq['a'] }}</dd>
             @endforeach
+            @if ($minimumStay)
+                <dt>Is there a minimum stay?</dt>
+                <dd>Yes: {{ $minimumStay }}. The booking calendar applies the right minimum when you choose your dates.</dd>
+            @endif
         </dl>
         <p class="mt-3">More answers about minimum stays, payment and events are on our <a href="{{ route('faq') }}">FAQ page</a>.</p>
         <p class="mt-4"><a href="{{ route('book-now') }}" class="btn btn-outline-primary">See availability and prices</a></p>

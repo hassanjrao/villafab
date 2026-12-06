@@ -1,0 +1,47 @@
+{
+  "source_note": "Winery distances and drive times are as listed on /wineries; local highlights are from /temecula and /villa-fabulosa.",
+  "wineries": [
+    ["South Coast Winery Resort & Spa", "1.8 miles", 4],
+    ["Bella Vista Winery", "1.9 miles", 4],
+    ["Maurice Car'rie Vineyard", "2.2 miles", 5],
+    ["Ponte Vineyard Inn", "2.2 miles", 4],
+    ["Carter Estate Winery and Resort", "2.2 miles", 5],
+    ["Avensole Winery", "2.3 miles", 5],
+    ["Wiens Family Cellars", "2.4 miles", 5],
+    ["Lorimar Vineyards and Winery", "2.5 miles", 5],
+    ["SC Cellars Vineyard & Winery", "2.5 miles", 5],
+    ["Peltzer Winery", "2.6 miles", 6],
+    ["Mount Palomar Winery", "2.6 miles", 6],
+    ["Bel Vino Winery", "2.6 miles", 6],
+    ["Falkner Winery", "2.7 miles", 6],
+    ["Miramonte Winery", "2.7 miles", 6],
+    ["Longshadow Ranch Winery", "2.7 miles", 6],
+    ["Somerset Winery", "2.8 miles", 5],
+    ["Fazeli Cellars Winery", "2.8 miles", 5],
+    ["Briar Rose Winery", "2.8 miles", 6],
+    ["Gershon Bachus Vintners", "3.0 miles", 6],
+    ["Robert Renzoni Vineyards", "3.0 miles", 6],
+    ["Lumiere Winery", "3.0 miles", 7],
+    ["Altisima Winery", "3.1 miles", 6]
+  ],
+  "extras": [
+    "Lake Skinner, about three minutes from the villa, is good for fishing, camping and hiking when the group wants a break from the vineyards.",
+    "Hot air balloons drift over the valley on many mornings, and the estate's hillside setting gives panoramic views of them.",
+    "Temecula has been named among the top 10 wine destinations in the world, and its golf courses and restaurants are a short drive from the estate.",
+    "Pechanga Casino and the valley's golf courses are close by for anyone who wants an evening or a round away from the villa."
+  ],
+  "headings": {
+    "temecula-wine-country": "Wineries a few minutes from the villa",
+    "riverside-county": "Close by in the Temecula Valley",
+    "southern-california": "What is near the villa",
+    "los-angeles": "Once you arrive from Los Angeles",
+    "orange-county": "Once you arrive from Orange County"
+  },
+  "leads": {
+    "temecula-wine-country": "Villa Fabulosa sits in the middle of Temecula's Winery Loop, with more than 55 wineries within a few miles.",
+    "riverside-county": "The estate is in the heart of Riverside County's wine region, with more than 55 wineries within a few miles of the gate.",
+    "southern-california": "Wherever in Southern California your group starts, the vineyards are on the doorstep once you arrive: more than 55 wineries lie within a few miles.",
+    "los-angeles": "After the drive from Los Angeles, the tasting rooms are minutes away: more than 55 wineries lie within a few miles of the villa.",
+    "orange-county": "After the drive inland from Orange County, the tasting rooms are minutes away: more than 55 wineries lie within a few miles of the villa."
+  }
+}
