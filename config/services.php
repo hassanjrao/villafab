@@ -43,6 +43,8 @@ return [
 
     'pinterest' => [
         'domain_verify' => env('PINTEREST_DOMAIN_VERIFY'),
+        // Pinterest tag (Ads Manager > Conversions). The tag stays off until set.
+        'tag_id'        => env('PINTEREST_TAG_ID'),
     ],
 
     'recaptcha' => [

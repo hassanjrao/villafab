@@ -15,6 +15,7 @@
 @endphp
 
 @include('layouts.partials.analytics')
+@include('layouts.partials.pinterest-tag')
 
 <!-- Required meta tags -->
 <meta charset="utf-8">
