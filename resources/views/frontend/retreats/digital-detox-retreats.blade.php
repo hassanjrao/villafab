@@ -8,6 +8,7 @@
         .site_header_carousel_fixed .carousel-item { height: calc(40vh - 80px); }
     }
 </style>
+@include('frontend.retreats.partials.style')
 @endsection
 
 @section('content')
@@ -70,21 +71,35 @@
     </div>
 </div>
 
-<!-- Section 1 -->
-<section id="section1" class="site_section_wrapper site_section_mobile" style="height:auto">
-    <div class="container"><div class="row"><div class="col-lg-12">
-        <div class="site_display_table"><div class="site_display_table_cell">
-            <div class="site_content_box">
-                <ul class="site_temecula_links site_content_list pl-4">
-                <li>Unplug and Recharge: Digital Detox Retreats in Temecula Wine Country at Villa Fabulosa</li>
-                <li>Step away from screens, notifications, and digital noise at Villa Fabulosa for the ultimate digital detox retreat in Temecula Wine Country.</li>
-                <li>Surrounded by the natural beauty of vineyards and hillside landscapes, our property invites you to rediscover the joy of genuine human connection and present-moment awareness.</li>
-                <li>Enjoy outdoor activities, wine country exploration, poolside relaxation, and meaningful conversations — all without the distraction of technology.</li>
-                <li>Book your digital detox retreat at Villa Fabulosa and rediscover what matters most in the serene beauty of Temecula Wine Country.</li>
-                </ul>
-            </div>
-        </div></div>
-    </div></div></div>
+<section class="site_section_wrapper pb-5" style="height:auto">
+    <div class="container retreat_section">
+        <h2>Unplug in nature, together</h2>
+        <p>A digital detox works best when there is something better to do than check a phone. Villa Fabulosa is a private 5-acre hillside estate in Temecula Wine Country, surrounded by vineyards and open hills, with enough to do outdoors to keep a group of up to 24 busy and off their screens all weekend.</p>
+
+        <h2>Outdoors, on the property</h2>
+        <ul>
+            <li>A <a href="{{ route('the-pool') }}">private pool</a> with two Baja shelves and an 8' × 12' spa.</li>
+            <li>An <a href="{{ route('miniature-golf-course') }}">18-hole miniature golf course</a> with 360-degree views of wine country.</li>
+            <li>A <a href="{{ route('the-sports-area') }}">sports court</a> for pickleball, basketball, volleyball and badminton, plus bocce, cornhole and a putting green.</li>
+            <li>A pergola seating 20 beside the outdoor kitchen, for long meals and sunsets.</li>
+        </ul>
+
+        <h2>Nature nearby</h2>
+        <p>Lake Skinner is about three minutes from the villa, with fishing, camping and hiking for a morning away from the house. Hot air balloons rise over the valley on many mornings, and the estate's hillside setting gives panoramic views of them. More than 55 wineries are within a few miles for an afternoon of tastings. See the <a href="{{ route('temecula') }}">Temecula guide</a>.</p>
+
+        <h2>Indoors, without screens</h2>
+        <p>The second sitting area has board games, the <a href="{{ route('game-rooms') }}">game room</a> has air hockey, foosball, shuffleboard, a poker table and a pool table, and cooking for the group in the kitchen is an activity in itself. The bedrooms have TVs, but nothing says they have to be switched on.</p>
+
+        <h2>Making the detox stick</h2>
+        <p>Agree the rules before you arrive: a basket for phones at the door, set times to check messages, and a plan for each day so nobody reaches for a screen out of boredom. A morning at the lake, an afternoon on the court and dinner under the pergola leaves little time to miss them.</p>
+
+        <h2>Questions</h2>
+        <dl class="retreat_faq">
+            @include('frontend.retreats.partials.faq-common')
+        </dl>
+        <p class="mt-4"><a href="{{ route('book-now') }}" class="btn btn-primary">Check dates and book direct</a></p>
+        <p class="mt-3">Also see <a href="{{ route('spiritual-retreats') }}">spiritual retreats</a> and <a href="{{ route('fitness-retreats') }}">fitness retreats</a>.</p>
+    </div>
 </section>
 
 @endsection

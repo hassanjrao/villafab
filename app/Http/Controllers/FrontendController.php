@@ -232,29 +232,9 @@ class FrontendController extends Controller
         return view('frontend.retreats.corporate-retreats');
     }
 
-    public function meditationRetreats()
-    {
-        return view('frontend.retreats.meditation-retreats');
-    }
-
-    public function yogaRetreats()
-    {
-        return view('frontend.retreats.yoga-retreats');
-    }
-
     public function spiritualRetreats()
     {
         return view('frontend.retreats.spiritual-retreats');
-    }
-
-    public function natureRetreats()
-    {
-        return view('frontend.retreats.nature-retreats');
-    }
-
-    public function couplesRetreats()
-    {
-        return view('frontend.retreats.couples-retreats');
     }
 
     public function fitnessRetreats()
@@ -265,16 +245,6 @@ class FrontendController extends Controller
     public function digitalDetoxRetreats()
     {
         return view('frontend.retreats.digital-detox-retreats');
-    }
-
-    public function weightLossRetreats()
-    {
-        return view('frontend.retreats.weight-loss-retreats');
-    }
-
-    public function detoxRetreats()
-    {
-        return view('frontend.retreats.detox-retreats');
     }
 
     public function spaRetreats()

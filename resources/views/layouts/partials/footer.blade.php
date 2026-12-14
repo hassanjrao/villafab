@@ -22,15 +22,9 @@
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/villa-fabulosa') }}">Villa Fabulosa</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/short-term-rental') }}">Short Term Rental</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/corporate-retreats') }}">Corporate Retreats</a></li>
-            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/meditation-retreats') }}">Meditation Retreats</a></li>
-            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/yoga-retreats') }}">Yoga Retreats</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/spiritual-retreats') }}">Spiritual Retreats</a></li>
-            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/nature-retreats') }}">Nature Retreats</a></li>
-            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/couples-retreats') }}">Couples Retreats</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/fitness-retreats') }}">Fitness Retreats</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/digital-detox-retreats') }}">Digital Detox Retreats</a></li>
-            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/weight-loss-retreats') }}">Weight Loss Retreats</a></li>
-            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/detox-retreats') }}">Detox Retreats</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/spa-retreats') }}">Spa Retreats</a></li>
             @if (\App\Support\StayPages::published())
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="{{ url('/stays') }}">Group Stays</a></li>

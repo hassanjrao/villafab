@@ -50,27 +50,27 @@
                 @php
                     $games = [
                         [
-                            'href' => 'video/9-Butt-Balloon.mp4',
+                            'href' => 'butt-balloon',
                             'img' => 'imgs/team-bonding/villa-fabulosa-butt-balloon.webp',
                             'title' => 'Butt Balloon',
                         ],
                         [
-                            'href' => 'video/1-Rope-Escape.mp4',
+                            'href' => 'rope-escape',
                             'img' => 'imgs/team-bonding/villa-fabulosa-rope-escape.webp',
                             'title' => 'Untangle',
                         ],
                         [
-                            'href' => 'video/5-Ping-Pong-in-a-Cup.mp4',
+                            'href' => 'ping-pong-in-a-cup',
                             'img' => 'imgs/team-bonding/villa-fabulosa-ping-pong-in-a-cup.webp',
                             'title' => 'Ping Pong in a Cup',
                         ],
                         [
-                            'href' => 'video/2-Balloon-Race.mp4',
+                            'href' => 'balloon-race',
                             'img' => 'imgs/team-bonding/villa-fabulosa-balloon-race.webp',
                             'title' => 'Balloon Race',
                         ],
                         [
-                            'href' => 'video/6-Pass-the-Ball.mp4',
+                            'href' => 'pass-the-ball',
                             'img' => 'imgs/team-bonding/villa-fabulosa-pass-the-ball.webp',
                             'title' => 'Pass the Ball',
                         ],
@@ -81,10 +81,9 @@
                     <div class="col mb-4">
                         <div class="site_team_box">
                             <div class="card">
-                                <a data-fancybox data-width="640" data-height="360"
-                                    href="{{ asset('frontend/' . $game['href']) }}">
+                                <a href="{{ url('/' . $game['href']) }}">
                                     <img src="{{ asset('frontend/' . $game['img']) }}" class="card-img-top"
-                                        alt="">
+                                        alt="{{ $game['title'] }} team bonding game at Villa Fabulosa">
                                     <div class="card-body">
                                         <h3 class="h5 card-title mb-0">{{ $game['title'] }}</h3>
                                     </div>
@@ -99,27 +98,27 @@
                 @php
                     $games2 = [
                         [
-                            'href' => 'video/3-Stuck-on-Paper.mp4',
+                            'href' => 'stuck-on-paper',
                             'img' => 'imgs/team-bonding/villa-fabulosa-stuck-on-paper.webp',
                             'title' => 'Stuck on Paper',
                         ],
                         [
-                            'href' => 'video/4-Pass-the-block.mp4',
+                            'href' => 'pass-the-block',
                             'img' => 'imgs/team-bonding/villa-fabulosa-pass-the-block.webp',
                             'title' => 'Pass the Block',
                         ],
                         [
-                            'href' => 'video/7-Mine-Fields.mp4',
+                            'href' => 'mine-fields',
                             'img' => 'imgs/team-bonding/villa-fabulosa-sports-field.webp',
                             'title' => 'Mine Fields',
                         ],
                         [
-                            'href' => 'video/8-The-Nuts-Stacker.mp4',
+                            'href' => 'the-nuts-stacker',
                             'img' => 'imgs/team-bonding/villa-fabulosa-the-nuts-stacker.webp',
                             'title' => 'Nuts Stacker',
                         ],
                         [
-                            'href' => 'video/10-Legs-Tied.mp4',
+                            'href' => 'legs-tied',
                             'img' => 'imgs/team-bonding/villa-fabulosa-legs-tied.webp',
                             'title' => 'Legs Tied',
                         ],
@@ -130,10 +129,9 @@
                     <div class="col mb-4">
                         <div class="site_team_box">
                             <div class="card">
-                                <a data-fancybox data-width="640" data-height="360"
-                                    href="{{ asset('frontend/' . $game['href']) }}">
+                                <a href="{{ url('/' . $game['href']) }}">
                                     <img loading="lazy" decoding="async" src="{{ asset('frontend/' . $game['img']) }}" class="card-img-top"
-                                        alt="">
+                                        alt="{{ $game['title'] }} team bonding game at Villa Fabulosa">
                                     <div class="card-body">
                                         <h3 class="h5 card-title mb-0">{{ $game['title'] }}</h3>
                                     </div>

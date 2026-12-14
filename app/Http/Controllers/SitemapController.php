@@ -33,9 +33,7 @@ class SitemapController extends Controller
                 'the-rooms', 'game-rooms', 'bridal-suite', 'the-pool', 'miniature-golf-course',
                 'the-sports-area', 'birds-eye', 'floorplan', 'kitchen', 'instructions', 'your-hosts',
                 'wineries', 'favorite-wineries', 'temecula', 'team-bonding', 'maps',
-                'yoga-retreats', 'meditation-retreats', 'spiritual-retreats', 'nature-retreats',
-                'couples-retreats', 'fitness-retreats', 'spa-retreats',
-                'digital-detox-retreats', 'weight-loss-retreats', 'detox-retreats',
+                'spiritual-retreats', 'fitness-retreats', 'spa-retreats', 'digital-detox-retreats',
             ],
         ],
         'supporting' => [

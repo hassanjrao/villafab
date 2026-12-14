@@ -100,19 +100,20 @@ Route::get('/trip-advisor', [FrontendController::class, 'tripAdvisor'])->name('t
 Route::get('/booking', [FrontendController::class, 'booking'])->name('booking');
 Route::get('/expedia', [FrontendController::class, 'expedia'])->name('expedia');
 
-// Retreat pages (flattened from subdirectories)
+// Retreat pages (flattened from subdirectories). Six thin variants with almost
+// no search demand were folded into the closest stronger page in Dec 2026.
 Route::get('/villa-fabulosa', [FrontendController::class, 'villaFabulosa'])->name('villa-fabulosa');
 Route::get('/short-term-rental', [FrontendController::class, 'shortTermRental'])->name('short-term-rental');
 Route::get('/corporate-retreats', [FrontendController::class, 'corporateRetreats'])->name('corporate-retreats');
-Route::get('/meditation-retreats', [FrontendController::class, 'meditationRetreats'])->name('meditation-retreats');
-Route::get('/yoga-retreats', [FrontendController::class, 'yogaRetreats'])->name('yoga-retreats');
+Route::permanentRedirect('/meditation-retreats', '/spiritual-retreats');
+Route::permanentRedirect('/yoga-retreats', '/spiritual-retreats');
 Route::get('/spiritual-retreats', [FrontendController::class, 'spiritualRetreats'])->name('spiritual-retreats');
-Route::get('/nature-retreats', [FrontendController::class, 'natureRetreats'])->name('nature-retreats');
-Route::get('/couples-retreats', [FrontendController::class, 'couplesRetreats'])->name('couples-retreats');
+Route::permanentRedirect('/nature-retreats', '/digital-detox-retreats');
+Route::permanentRedirect('/couples-retreats', '/villa-fabulosa');
 Route::get('/fitness-retreats', [FrontendController::class, 'fitnessRetreats'])->name('fitness-retreats');
 Route::get('/digital-detox-retreats', [FrontendController::class, 'digitalDetoxRetreats'])->name('digital-detox-retreats');
-Route::get('/weight-loss-retreats', [FrontendController::class, 'weightLossRetreats'])->name('weight-loss-retreats');
-Route::get('/detox-retreats', [FrontendController::class, 'detoxRetreats'])->name('detox-retreats');
+Route::permanentRedirect('/weight-loss-retreats', '/fitness-retreats');
+Route::permanentRedirect('/detox-retreats', '/spa-retreats');
 Route::get('/spa-retreats', [FrontendController::class, 'spaRetreats'])->name('spa-retreats');
 
 

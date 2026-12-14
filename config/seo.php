@@ -162,35 +162,17 @@ return [
         'corporate-retreats' => [
             'description' => 'Host a corporate retreat at Villa Fabulosa in Temecula Wine Country. Space for 24 overnight, coached team bonding and 55 wineries minutes away.',
         ],
-        'meditation-retreats' => [
-            'description' => 'Run a meditation retreat at Villa Fabulosa in Temecula Wine Country, with quiet hillside grounds, vineyard views and room for 24 guests to stay on site.',
-        ],
-        'yoga-retreats' => [
-            'description' => 'Host a yoga retreat at Villa Fabulosa in Temecula Wine Country. Open outdoor practice space, private pool area and accommodation for up to 24 guests.',
-        ],
         'spiritual-retreats' => [
-            'description' => 'A private hillside estate in Temecula Wine Country for spiritual retreats, with space for 24 guests and grounds set well away from the road.',
-        ],
-        'nature-retreats' => [
-            'description' => 'Villa Fabulosa sits on a hillside above Temecula Wine Country, with open grounds and vineyard views that suit nature retreats for up to 24 guests.',
-        ],
-        'couples-retreats' => [
-            'description' => 'Bring several couples to Villa Fabulosa in Temecula Wine Country. 7 bedrooms, 5.5 baths, a private pool and 55 wineries within a short drive.',
+            'description' => 'A private hillside estate in Temecula Wine Country for spiritual, yoga and meditation retreats, with valley views and space for 24 guests to stay.',
         ],
         'fitness-retreats' => [
-            'description' => 'Host a fitness retreat at Villa Fabulosa in Temecula Wine Country, with a private sports field, pool and space for 24 guests to stay on site.',
+            'description' => 'Host a fitness retreat at Villa Fabulosa in Temecula Wine Country, with a sports court, mini golf, a private pool and spa, and space for 24 guests to stay on site.',
         ],
         'digital-detox-retreats' => [
-            'description' => 'A hillside estate in Temecula Wine Country for digital detox retreats, with games, a pool, mini golf and plenty of reasons to leave the phone indoors.',
-        ],
-        'weight-loss-retreats' => [
-            'description' => 'Villa Fabulosa offers a private Temecula Wine Country base for weight loss retreats, with a full kitchen, sports field and room for 24 guests.',
-        ],
-        'detox-retreats' => [
-            'description' => 'Run a detox retreat at Villa Fabulosa in Temecula Wine Country, with a chef-scale kitchen, private pool and accommodation for up to 24 guests.',
+            'description' => 'A hillside estate in Temecula Wine Country for digital detox retreats, with Lake Skinner nearby, a pool, mini golf and plenty of reasons to leave the phone indoors.',
         ],
         'spa-retreats' => [
-            'description' => 'Host a spa retreat at Villa Fabulosa in Temecula Wine Country, with a private pool, outdoor shower, quiet hillside grounds and space for 24 guests.',
+            'description' => 'Host a spa retreat at Villa Fabulosa in Temecula Wine Country, with a private pool and spa, a bridal suite for getting ready and space for 24 guests.',
         ],
 
         // ── Booking-platform pages ────────────────────────────────────────
