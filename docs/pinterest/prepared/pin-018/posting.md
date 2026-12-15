@@ -14,7 +14,7 @@ Comparing luxury vacation home rentals for a getaway from Los Angeles? Discover 
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_018
+https://villafabulosa.com/stays/luxury-vacation-home-rentals-getaway-from-los-angeles?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_018
 
 ## Alt text
 

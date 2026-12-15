@@ -14,7 +14,7 @@ Planning to rent luxury houses in Temecula Wine Country? Meet Villa Fabulosa, a 
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_028
+https://villafabulosa.com/stays/rent-luxury-houses-temecula-wine-country?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_028
 
 ## Alt text
 

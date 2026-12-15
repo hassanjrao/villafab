@@ -14,7 +14,7 @@ Want to rent luxury houses for a getaway from Orange County? Consider Villa Fabu
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_032
+https://villafabulosa.com/stays/rent-luxury-houses-getaway-from-orange-county?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_032
 
 ## Alt text
 

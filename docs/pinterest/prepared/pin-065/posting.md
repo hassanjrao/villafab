@@ -14,7 +14,7 @@ Searching for private villas to rent for your next escape in Southern California
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_065
+https://villafabulosa.com/stays/private-villas-to-rent-southern-california?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_065
 
 ## Alt text
 

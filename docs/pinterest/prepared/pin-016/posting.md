@@ -14,7 +14,7 @@ Searching for luxury vacation home rentals in Temecula, Riverside County? Meet V
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_016
+https://villafabulosa.com/stays/luxury-vacation-home-rentals-riverside-county?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_016
 
 ## Alt text
 

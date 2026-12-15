@@ -14,7 +14,7 @@ Looking for a large vacation rental in Temecula Wine Country? Consider Villa Fab
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_033
+https://villafabulosa.com/stays/large-vacation-rental-temecula-wine-country?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_033
 
 ## Alt text
 

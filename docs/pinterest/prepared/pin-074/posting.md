@@ -14,7 +14,7 @@ Considering large villa holidays for time together for a getaway from Los Angele
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_074
+https://villafabulosa.com/stays/large-villa-holidays-getaway-from-los-angeles?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_074
 
 ## Alt text
 

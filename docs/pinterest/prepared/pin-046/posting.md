@@ -14,7 +14,7 @@ Comparing large group vacation rentals in Temecula Wine Country? Discover the pr
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_046
+https://villafabulosa.com/stays/large-group-vacation-rentals-temecula-wine-country?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_046
 
 ## Alt text
 

@@ -14,7 +14,7 @@ Looking for a luxury villa rental for a getaway from Orange County? Discover Vil
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_015
+https://villafabulosa.com/stays/luxury-villa-rental-getaway-from-orange-county?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_015
 
 ## Alt text
 

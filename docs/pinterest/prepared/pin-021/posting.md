@@ -14,7 +14,7 @@ Looking for luxury villa vacation rentals in Southern California? Consider Villa
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_021
+https://villafabulosa.com/stays/luxury-villa-vacation-rentals-southern-california?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_021
 
 ## Alt text
 

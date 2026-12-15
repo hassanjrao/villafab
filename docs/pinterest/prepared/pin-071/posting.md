@@ -14,7 +14,7 @@ Considering large villa holidays for time together in Temecula Wine Country? Get
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_071
+https://villafabulosa.com/stays/large-villa-holidays-temecula-wine-country?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_071
 
 ## Alt text
 

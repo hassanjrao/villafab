@@ -14,7 +14,7 @@ Hoping to rent a mansion for a weekend in Temecula Wine Country? Discover the pr
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_054
+https://villafabulosa.com/stays/rent-a-mansion-for-a-weekend-temecula-wine-country?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_054
 
 ## Alt text
 

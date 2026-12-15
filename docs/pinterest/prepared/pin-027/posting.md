@@ -14,7 +14,7 @@ Considering exclusive villa rentals for a getaway from Los Angeles? Discover Vil
 
 ## Destination
 
-https://villafabulosa.com/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_027
+https://villafabulosa.com/stays/exclusive-villa-rentals-getaway-from-los-angeles?utm_source=pinterest&utm_medium=organic_social&utm_campaign=villa_fabulosa_75_pins&utm_content=pin_027
 
 ## Alt text
 
