@@ -42,7 +42,7 @@ class SitemapController extends Controller
             'routes'     => [
                 'balloon-race', 'butt-balloon', 'legs-tied', 'mine-fields', 'pass-the-ball',
                 'pass-the-block', 'ping-pong-in-a-cup', 'rope-escape', 'stuck-on-paper',
-                'the-nuts-stacker',
+                'the-nuts-stacker', 'privacy-policy',
             ],
         ],
     ];

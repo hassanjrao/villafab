@@ -39,6 +39,7 @@ Route::get('/stays', [StayController::class, 'index'])->name('stays');
 Route::get('/stays/{slug}', [StayController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('stays.show');
 Route::get('/about', [FrontendController::class, 'about'])->name('about');
 Route::get('/faq', [FaqController::class, 'index'])->name('faq');
+Route::view('/privacy-policy', 'frontend.privacy-policy')->name('privacy-policy');
 Route::get('/instructions', [FrontendController::class, 'instructions'])->name('instructions');
 Route::get('/your-hosts', [FrontendController::class, 'yourHosts'])->name('your-hosts');
 Route::get('/book-now', [FrontendController::class, 'bookNow'])->name('book-now');
